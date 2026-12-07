@@ -1,0 +1,4676 @@
+{
+  "charts": [
+    {
+      "question": "Q1",
+      "sheet": "总体图表",
+      "anchor": "A5",
+      "style": "doughnut",
+      "sort_mode": "original",
+      "axis_group": "Q1|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "总体",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B2",
+              "source_sheet": "总数据表",
+              "source_cell": "C3",
+              "original_index": 0,
+              "value": 0.5
+            },
+            {
+              "helper_cell": "B3",
+              "source_sheet": "总数据表",
+              "source_cell": "C4",
+              "original_index": 1,
+              "value": 0.5
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A2",
+              "source_sheet": "总数据表",
+              "source_cell": "B3",
+              "original_index": 0,
+              "value": "养宠"
+            },
+            {
+              "helper_cell": "A3",
+              "source_sheet": "总数据表",
+              "source_cell": "B4",
+              "original_index": 1,
+              "value": "无宠"
+            }
+          ],
+          "values": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "reading_task": "查看少量互斥类别构成",
+      "chart_part": "xl/drawings/charts/chart1.xml",
+      "option_labels": [
+        "养宠",
+        "无宠"
+      ]
+    },
+    {
+      "question": "Q2",
+      "sheet": "总体图表",
+      "anchor": "A34",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q2|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "总体",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B17",
+              "source_sheet": "总数据表",
+              "source_cell": "C9",
+              "original_index": 0,
+              "value": 0.26666666666666666
+            },
+            {
+              "helper_cell": "B18",
+              "source_sheet": "总数据表",
+              "source_cell": "C10",
+              "original_index": 1,
+              "value": 0.375
+            },
+            {
+              "helper_cell": "B19",
+              "source_sheet": "总数据表",
+              "source_cell": "C11",
+              "original_index": 2,
+              "value": 0.35833333333333334
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A17",
+              "source_sheet": "总数据表",
+              "source_cell": "B9",
+              "original_index": 0,
+              "value": "1—2天"
+            },
+            {
+              "helper_cell": "A18",
+              "source_sheet": "总数据表",
+              "source_cell": "B10",
+              "original_index": 1,
+              "value": "3—4天"
+            },
+            {
+              "helper_cell": "A19",
+              "source_sheet": "总数据表",
+              "source_cell": "B11",
+              "original_index": 2,
+              "value": "5—7天"
+            }
+          ],
+          "values": [
+            0.26666666666666666,
+            0.375,
+            0.35833333333333334
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart2.xml",
+      "option_labels": [
+        "1—2天",
+        "3—4天",
+        "5—7天"
+      ]
+    },
+    {
+      "question": "Q3",
+      "sheet": "总体图表",
+      "anchor": "A63",
+      "style": "bar",
+      "sort_mode": "group_descending",
+      "axis_group": "Q3|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "总体",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B35",
+              "source_sheet": "总数据表",
+              "source_cell": "C16",
+              "original_index": 0,
+              "value": 0.4824561403508772
+            },
+            {
+              "helper_cell": "B36",
+              "source_sheet": "总数据表",
+              "source_cell": "C17",
+              "original_index": 1,
+              "value": 0.37719298245614036
+            },
+            {
+              "helper_cell": "B37",
+              "source_sheet": "总数据表",
+              "source_cell": "C19",
+              "original_index": 3,
+              "value": 0.34210526315789475
+            },
+            {
+              "helper_cell": "B38",
+              "source_sheet": "总数据表",
+              "source_cell": "C18",
+              "original_index": 2,
+              "value": 0.21052631578947367
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A35",
+              "source_sheet": "总数据表",
+              "source_cell": "B16",
+              "original_index": 0,
+              "value": "毛发缠绕"
+            },
+            {
+              "helper_cell": "A36",
+              "source_sheet": "总数据表",
+              "source_cell": "B17",
+              "original_index": 1,
+              "value": "边角清洁不净"
+            },
+            {
+              "helper_cell": "A37",
+              "source_sheet": "总数据表",
+              "source_cell": "B19",
+              "original_index": 3,
+              "value": "清洗维护费时"
+            },
+            {
+              "helper_cell": "A38",
+              "source_sheet": "总数据表",
+              "source_cell": "B18",
+              "original_index": 2,
+              "value": "噪音影响"
+            }
+          ],
+          "values": [
+            0.4824561403508772,
+            0.37719298245614036,
+            0.34210526315789475,
+            0.21052631578947367
+          ]
+        }
+      ],
+      "reading_task": "比较多选项选择比例",
+      "chart_part": "xl/drawings/charts/chart3.xml",
+      "option_indices": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "option_labels": [
+        "毛发缠绕",
+        "边角清洁不净",
+        "清洗维护费时",
+        "噪音影响"
+      ]
+    },
+    {
+      "question": "Q4",
+      "sheet": "总体图表",
+      "anchor": "A92",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q4|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "非常不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B77",
+              "source_sheet": "总数据表",
+              "source_cell": "C25",
+              "original_index": 0,
+              "value": 0.14655172413793102
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A77",
+              "source_sheet": "总数据表",
+              "source_cell": "C24",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.14655172413793102
+          ]
+        },
+        {
+          "name": "比较不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C77",
+              "source_sheet": "总数据表",
+              "source_cell": "C26",
+              "original_index": 0,
+              "value": 0.12931034482758622
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A77",
+              "source_sheet": "总数据表",
+              "source_cell": "C24",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.12931034482758622
+          ]
+        },
+        {
+          "name": "一般",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D77",
+              "source_sheet": "总数据表",
+              "source_cell": "C27",
+              "original_index": 0,
+              "value": 0.20689655172413793
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A77",
+              "source_sheet": "总数据表",
+              "source_cell": "C24",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.20689655172413793
+          ]
+        },
+        {
+          "name": "比较满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E77",
+              "source_sheet": "总数据表",
+              "source_cell": "C28",
+              "original_index": 0,
+              "value": 0.3275862068965517
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A77",
+              "source_sheet": "总数据表",
+              "source_cell": "C24",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.3275862068965517
+          ]
+        },
+        {
+          "name": "非常满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F77",
+              "source_sheet": "总数据表",
+              "source_cell": "C29",
+              "original_index": 0,
+              "value": 0.1896551724137931
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A77",
+              "source_sheet": "总数据表",
+              "source_cell": "C24",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.1896551724137931
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart4.xml",
+      "option_labels": [
+        "总计"
+      ]
+    },
+    {
+      "question": "Q5",
+      "sheet": "总体图表",
+      "anchor": "A121",
+      "style": "doughnut",
+      "sort_mode": "original",
+      "axis_group": "Q5|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "总体",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B92",
+              "source_sheet": "总数据表",
+              "source_cell": "C36",
+              "original_index": 0,
+              "value": 0.25
+            },
+            {
+              "helper_cell": "B93",
+              "source_sheet": "总数据表",
+              "source_cell": "C37",
+              "original_index": 1,
+              "value": 0.75
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A92",
+              "source_sheet": "总数据表",
+              "source_cell": "B36",
+              "original_index": 0,
+              "value": "联系过"
+            },
+            {
+              "helper_cell": "A93",
+              "source_sheet": "总数据表",
+              "source_cell": "B37",
+              "original_index": 1,
+              "value": "没有"
+            }
+          ],
+          "values": [
+            0.25,
+            0.75
+          ]
+        }
+      ],
+      "reading_task": "查看少量互斥类别构成",
+      "chart_part": "xl/drawings/charts/chart5.xml",
+      "option_labels": [
+        "联系过",
+        "没有"
+      ]
+    },
+    {
+      "question": "Q6",
+      "sheet": "总体图表",
+      "anchor": "A150",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q6|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "非常不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B107",
+              "source_sheet": "总数据表",
+              "source_cell": "C42",
+              "original_index": 0,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A107",
+              "source_sheet": "总数据表",
+              "source_cell": "C41",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0
+          ]
+        },
+        {
+          "name": "比较不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C107",
+              "source_sheet": "总数据表",
+              "source_cell": "C43",
+              "original_index": 0,
+              "value": 0.32142857142857145
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A107",
+              "source_sheet": "总数据表",
+              "source_cell": "C41",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.32142857142857145
+          ]
+        },
+        {
+          "name": "一般",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D107",
+              "source_sheet": "总数据表",
+              "source_cell": "C44",
+              "original_index": 0,
+              "value": 0.25
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A107",
+              "source_sheet": "总数据表",
+              "source_cell": "C41",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.25
+          ]
+        },
+        {
+          "name": "比较满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E107",
+              "source_sheet": "总数据表",
+              "source_cell": "C45",
+              "original_index": 0,
+              "value": 0.07142857142857142
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A107",
+              "source_sheet": "总数据表",
+              "source_cell": "C41",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.07142857142857142
+          ]
+        },
+        {
+          "name": "非常满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F107",
+              "source_sheet": "总数据表",
+              "source_cell": "C46",
+              "original_index": 0,
+              "value": 0.35714285714285715
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A107",
+              "source_sheet": "总数据表",
+              "source_cell": "C41",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.35714285714285715
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart6.xml",
+      "option_labels": [
+        "总计"
+      ]
+    },
+    {
+      "question": "Q7",
+      "sheet": "总体图表",
+      "anchor": "A179",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q7|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "贬损者（0—6分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B122",
+              "source_sheet": "总数据表",
+              "source_cell": "C65",
+              "original_index": 0,
+              "value": 0.4782608695652174
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A122",
+              "source_sheet": "总数据表",
+              "source_cell": "C52",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.4782608695652174
+          ]
+        },
+        {
+          "name": "中立者（7—8分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C122",
+              "source_sheet": "总数据表",
+              "source_cell": "C66",
+              "original_index": 0,
+              "value": 0.3652173913043478
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A122",
+              "source_sheet": "总数据表",
+              "source_cell": "C52",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.3652173913043478
+          ]
+        },
+        {
+          "name": "推荐者（9—10分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D122",
+              "source_sheet": "总数据表",
+              "source_cell": "C67",
+              "original_index": 0,
+              "value": 0.1565217391304348
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A122",
+              "source_sheet": "总数据表",
+              "source_cell": "C52",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.1565217391304348
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart7.xml",
+      "option_labels": [
+        "总计"
+      ]
+    },
+    {
+      "question": "Q8",
+      "sheet": "总体图表",
+      "anchor": "A208",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q8|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "1分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B137",
+              "source_sheet": "总数据表",
+              "source_cell": "C73",
+              "original_index": 0,
+              "value": 0.13333333333333333
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A137",
+              "source_sheet": "总数据表",
+              "source_cell": "C72",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.13333333333333333
+          ]
+        },
+        {
+          "name": "2分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C137",
+              "source_sheet": "总数据表",
+              "source_cell": "C74",
+              "original_index": 0,
+              "value": 0.21666666666666667
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A137",
+              "source_sheet": "总数据表",
+              "source_cell": "C72",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.21666666666666667
+          ]
+        },
+        {
+          "name": "3分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D137",
+              "source_sheet": "总数据表",
+              "source_cell": "C75",
+              "original_index": 0,
+              "value": 0.375
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A137",
+              "source_sheet": "总数据表",
+              "source_cell": "C72",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.375
+          ]
+        },
+        {
+          "name": "4分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E137",
+              "source_sheet": "总数据表",
+              "source_cell": "C76",
+              "original_index": 0,
+              "value": 0.19166666666666668
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A137",
+              "source_sheet": "总数据表",
+              "source_cell": "C72",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.19166666666666668
+          ]
+        },
+        {
+          "name": "5分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F137",
+              "source_sheet": "总数据表",
+              "source_cell": "C77",
+              "original_index": 0,
+              "value": 0.08333333333333333
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A137",
+              "source_sheet": "总数据表",
+              "source_cell": "C72",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.08333333333333333
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart8.xml",
+      "option_labels": [
+        "总计"
+      ]
+    },
+    {
+      "question": "Q9",
+      "sheet": "总体图表",
+      "anchor": "A237",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q9|总体图表|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "1分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B152",
+              "source_sheet": "总数据表",
+              "source_cell": "C84",
+              "original_index": 0,
+              "value": 0.11403508771929824
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A152",
+              "source_sheet": "总数据表",
+              "source_cell": "C83",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.11403508771929824
+          ]
+        },
+        {
+          "name": "2分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C152",
+              "source_sheet": "总数据表",
+              "source_cell": "C85",
+              "original_index": 0,
+              "value": 0.14035087719298245
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A152",
+              "source_sheet": "总数据表",
+              "source_cell": "C83",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.14035087719298245
+          ]
+        },
+        {
+          "name": "3分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D152",
+              "source_sheet": "总数据表",
+              "source_cell": "C86",
+              "original_index": 0,
+              "value": 0.21929824561403508
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A152",
+              "source_sheet": "总数据表",
+              "source_cell": "C83",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.21929824561403508
+          ]
+        },
+        {
+          "name": "4分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E152",
+              "source_sheet": "总数据表",
+              "source_cell": "C87",
+              "original_index": 0,
+              "value": 0.32456140350877194
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A152",
+              "source_sheet": "总数据表",
+              "source_cell": "C83",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.32456140350877194
+          ]
+        },
+        {
+          "name": "5分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F152",
+              "source_sheet": "总数据表",
+              "source_cell": "C88",
+              "original_index": 0,
+              "value": 0.20175438596491227
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A152",
+              "source_sheet": "总数据表",
+              "source_cell": "C83",
+              "original_index": 0,
+              "value": "总计"
+            }
+          ],
+          "values": [
+            0.20175438596491227
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart9.xml",
+      "option_labels": [
+        "总计"
+      ]
+    },
+    {
+      "question": "Q1",
+      "sheet": "按养宠情况比较",
+      "anchor": "A5",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q1|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "养宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B7",
+              "source_sheet": "总数据表",
+              "source_cell": "D3",
+              "original_index": 0,
+              "value": 1
+            },
+            {
+              "helper_cell": "B8",
+              "source_sheet": "总数据表",
+              "source_cell": "D4",
+              "original_index": 1,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A7",
+              "source_sheet": "总数据表",
+              "source_cell": "B3",
+              "original_index": 0,
+              "value": "养宠"
+            },
+            {
+              "helper_cell": "A8",
+              "source_sheet": "总数据表",
+              "source_cell": "B4",
+              "original_index": 1,
+              "value": "无宠"
+            }
+          ],
+          "values": [
+            1,
+            0
+          ]
+        },
+        {
+          "name": "无宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C7",
+              "source_sheet": "总数据表",
+              "source_cell": "E3",
+              "original_index": 0,
+              "value": 0
+            },
+            {
+              "helper_cell": "C8",
+              "source_sheet": "总数据表",
+              "source_cell": "E4",
+              "original_index": 1,
+              "value": 1
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A7",
+              "source_sheet": "总数据表",
+              "source_cell": "B3",
+              "original_index": 0,
+              "value": "养宠"
+            },
+            {
+              "helper_cell": "A8",
+              "source_sheet": "总数据表",
+              "source_cell": "B4",
+              "original_index": 1,
+              "value": "无宠"
+            }
+          ],
+          "values": [
+            0,
+            1
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart10.xml",
+      "option_labels": [
+        "养宠",
+        "无宠"
+      ]
+    },
+    {
+      "question": "Q2",
+      "sheet": "按养宠情况比较",
+      "anchor": "A34",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q2|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "养宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B23",
+              "source_sheet": "总数据表",
+              "source_cell": "D9",
+              "original_index": 0,
+              "value": 0.18333333333333332
+            },
+            {
+              "helper_cell": "B24",
+              "source_sheet": "总数据表",
+              "source_cell": "D10",
+              "original_index": 1,
+              "value": 0.2833333333333333
+            },
+            {
+              "helper_cell": "B25",
+              "source_sheet": "总数据表",
+              "source_cell": "D11",
+              "original_index": 2,
+              "value": 0.5333333333333333
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A23",
+              "source_sheet": "总数据表",
+              "source_cell": "B9",
+              "original_index": 0,
+              "value": "1—2天"
+            },
+            {
+              "helper_cell": "A24",
+              "source_sheet": "总数据表",
+              "source_cell": "B10",
+              "original_index": 1,
+              "value": "3—4天"
+            },
+            {
+              "helper_cell": "A25",
+              "source_sheet": "总数据表",
+              "source_cell": "B11",
+              "original_index": 2,
+              "value": "5—7天"
+            }
+          ],
+          "values": [
+            0.18333333333333332,
+            0.2833333333333333,
+            0.5333333333333333
+          ]
+        },
+        {
+          "name": "无宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C23",
+              "source_sheet": "总数据表",
+              "source_cell": "E9",
+              "original_index": 0,
+              "value": 0.35
+            },
+            {
+              "helper_cell": "C24",
+              "source_sheet": "总数据表",
+              "source_cell": "E10",
+              "original_index": 1,
+              "value": 0.4666666666666667
+            },
+            {
+              "helper_cell": "C25",
+              "source_sheet": "总数据表",
+              "source_cell": "E11",
+              "original_index": 2,
+              "value": 0.18333333333333332
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A23",
+              "source_sheet": "总数据表",
+              "source_cell": "B9",
+              "original_index": 0,
+              "value": "1—2天"
+            },
+            {
+              "helper_cell": "A24",
+              "source_sheet": "总数据表",
+              "source_cell": "B10",
+              "original_index": 1,
+              "value": "3—4天"
+            },
+            {
+              "helper_cell": "A25",
+              "source_sheet": "总数据表",
+              "source_cell": "B11",
+              "original_index": 2,
+              "value": "5—7天"
+            }
+          ],
+          "values": [
+            0.35,
+            0.4666666666666667,
+            0.18333333333333332
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart11.xml",
+      "option_labels": [
+        "1—2天",
+        "3—4天",
+        "5—7天"
+      ]
+    },
+    {
+      "question": "Q3",
+      "sheet": "按养宠情况比较",
+      "anchor": "A63",
+      "style": "bar",
+      "sort_mode": "group_descending",
+      "axis_group": "Q3|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "养宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B42",
+              "source_sheet": "总数据表",
+              "source_cell": "D16",
+              "original_index": 0,
+              "value": 0.7192982456140351
+            },
+            {
+              "helper_cell": "B43",
+              "source_sheet": "总数据表",
+              "source_cell": "D19",
+              "original_index": 3,
+              "value": 0.49122807017543857
+            },
+            {
+              "helper_cell": "B44",
+              "source_sheet": "总数据表",
+              "source_cell": "D17",
+              "original_index": 1,
+              "value": 0.40350877192982454
+            },
+            {
+              "helper_cell": "B45",
+              "source_sheet": "总数据表",
+              "source_cell": "D18",
+              "original_index": 2,
+              "value": 0.19298245614035087
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A42",
+              "source_sheet": "总数据表",
+              "source_cell": "B16",
+              "original_index": 0,
+              "value": "毛发缠绕"
+            },
+            {
+              "helper_cell": "A43",
+              "source_sheet": "总数据表",
+              "source_cell": "B19",
+              "original_index": 3,
+              "value": "清洗维护费时"
+            },
+            {
+              "helper_cell": "A44",
+              "source_sheet": "总数据表",
+              "source_cell": "B17",
+              "original_index": 1,
+              "value": "边角清洁不净"
+            },
+            {
+              "helper_cell": "A45",
+              "source_sheet": "总数据表",
+              "source_cell": "B18",
+              "original_index": 2,
+              "value": "噪音影响"
+            }
+          ],
+          "values": [
+            0.7192982456140351,
+            0.49122807017543857,
+            0.40350877192982454,
+            0.19298245614035087
+          ]
+        }
+      ],
+      "reading_task": "比较多选项选择比例",
+      "chart_part": "xl/drawings/charts/chart12.xml",
+      "option_indices": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "option_labels": [
+        "毛发缠绕",
+        "清洗维护费时",
+        "边角清洁不净",
+        "噪音影响"
+      ]
+    },
+    {
+      "question": "Q3",
+      "sheet": "按养宠情况比较",
+      "anchor": "A92",
+      "style": "bar",
+      "sort_mode": "group_descending",
+      "axis_group": "Q3|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "无宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B49",
+              "source_sheet": "总数据表",
+              "source_cell": "E17",
+              "original_index": 1,
+              "value": 0.3508771929824561
+            },
+            {
+              "helper_cell": "B50",
+              "source_sheet": "总数据表",
+              "source_cell": "E16",
+              "original_index": 0,
+              "value": 0.24561403508771928
+            },
+            {
+              "helper_cell": "B51",
+              "source_sheet": "总数据表",
+              "source_cell": "E18",
+              "original_index": 2,
+              "value": 0.22807017543859648
+            },
+            {
+              "helper_cell": "B52",
+              "source_sheet": "总数据表",
+              "source_cell": "E19",
+              "original_index": 3,
+              "value": 0.19298245614035087
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A49",
+              "source_sheet": "总数据表",
+              "source_cell": "B17",
+              "original_index": 1,
+              "value": "边角清洁不净"
+            },
+            {
+              "helper_cell": "A50",
+              "source_sheet": "总数据表",
+              "source_cell": "B16",
+              "original_index": 0,
+              "value": "毛发缠绕"
+            },
+            {
+              "helper_cell": "A51",
+              "source_sheet": "总数据表",
+              "source_cell": "B18",
+              "original_index": 2,
+              "value": "噪音影响"
+            },
+            {
+              "helper_cell": "A52",
+              "source_sheet": "总数据表",
+              "source_cell": "B19",
+              "original_index": 3,
+              "value": "清洗维护费时"
+            }
+          ],
+          "values": [
+            0.3508771929824561,
+            0.24561403508771928,
+            0.22807017543859648,
+            0.19298245614035087
+          ]
+        }
+      ],
+      "reading_task": "比较多选项选择比例",
+      "chart_part": "xl/drawings/charts/chart13.xml",
+      "option_indices": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "option_labels": [
+        "边角清洁不净",
+        "毛发缠绕",
+        "噪音影响",
+        "清洗维护费时"
+      ]
+    },
+    {
+      "question": "Q4",
+      "sheet": "按养宠情况比较",
+      "anchor": "A121",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q4|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "非常不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B81",
+              "source_sheet": "总数据表",
+              "source_cell": "D25",
+              "original_index": 0,
+              "value": 0.1896551724137931
+            },
+            {
+              "helper_cell": "B82",
+              "source_sheet": "总数据表",
+              "source_cell": "E25",
+              "original_index": 1,
+              "value": 0.10344827586206896
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A81",
+              "source_sheet": "总数据表",
+              "source_cell": "D24",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A82",
+              "source_sheet": "总数据表",
+              "source_cell": "E24",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.1896551724137931,
+            0.10344827586206896
+          ]
+        },
+        {
+          "name": "比较不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C81",
+              "source_sheet": "总数据表",
+              "source_cell": "D26",
+              "original_index": 0,
+              "value": 0.1896551724137931
+            },
+            {
+              "helper_cell": "C82",
+              "source_sheet": "总数据表",
+              "source_cell": "E26",
+              "original_index": 1,
+              "value": 0.06896551724137931
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A81",
+              "source_sheet": "总数据表",
+              "source_cell": "D24",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A82",
+              "source_sheet": "总数据表",
+              "source_cell": "E24",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.1896551724137931,
+            0.06896551724137931
+          ]
+        },
+        {
+          "name": "一般",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D81",
+              "source_sheet": "总数据表",
+              "source_cell": "D27",
+              "original_index": 0,
+              "value": 0.20689655172413793
+            },
+            {
+              "helper_cell": "D82",
+              "source_sheet": "总数据表",
+              "source_cell": "E27",
+              "original_index": 1,
+              "value": 0.20689655172413793
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A81",
+              "source_sheet": "总数据表",
+              "source_cell": "D24",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A82",
+              "source_sheet": "总数据表",
+              "source_cell": "E24",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.20689655172413793,
+            0.20689655172413793
+          ]
+        },
+        {
+          "name": "比较满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E81",
+              "source_sheet": "总数据表",
+              "source_cell": "D28",
+              "original_index": 0,
+              "value": 0.27586206896551724
+            },
+            {
+              "helper_cell": "E82",
+              "source_sheet": "总数据表",
+              "source_cell": "E28",
+              "original_index": 1,
+              "value": 0.3793103448275862
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A81",
+              "source_sheet": "总数据表",
+              "source_cell": "D24",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A82",
+              "source_sheet": "总数据表",
+              "source_cell": "E24",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.27586206896551724,
+            0.3793103448275862
+          ]
+        },
+        {
+          "name": "非常满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F81",
+              "source_sheet": "总数据表",
+              "source_cell": "D29",
+              "original_index": 0,
+              "value": 0.13793103448275862
+            },
+            {
+              "helper_cell": "F82",
+              "source_sheet": "总数据表",
+              "source_cell": "E29",
+              "original_index": 1,
+              "value": 0.2413793103448276
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A81",
+              "source_sheet": "总数据表",
+              "source_cell": "D24",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A82",
+              "source_sheet": "总数据表",
+              "source_cell": "E24",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.13793103448275862,
+            0.2413793103448276
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart14.xml",
+      "option_labels": [
+        "养宠家庭",
+        "无宠家庭"
+      ]
+    },
+    {
+      "question": "Q5",
+      "sheet": "按养宠情况比较",
+      "anchor": "A150",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q5|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "养宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B97",
+              "source_sheet": "总数据表",
+              "source_cell": "D36",
+              "original_index": 0,
+              "value": 0.25
+            },
+            {
+              "helper_cell": "B98",
+              "source_sheet": "总数据表",
+              "source_cell": "D37",
+              "original_index": 1,
+              "value": 0.75
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A97",
+              "source_sheet": "总数据表",
+              "source_cell": "B36",
+              "original_index": 0,
+              "value": "联系过"
+            },
+            {
+              "helper_cell": "A98",
+              "source_sheet": "总数据表",
+              "source_cell": "B37",
+              "original_index": 1,
+              "value": "没有"
+            }
+          ],
+          "values": [
+            0.25,
+            0.75
+          ]
+        },
+        {
+          "name": "无宠家庭",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C97",
+              "source_sheet": "总数据表",
+              "source_cell": "E36",
+              "original_index": 0,
+              "value": 0.25
+            },
+            {
+              "helper_cell": "C98",
+              "source_sheet": "总数据表",
+              "source_cell": "E37",
+              "original_index": 1,
+              "value": 0.75
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A97",
+              "source_sheet": "总数据表",
+              "source_cell": "B36",
+              "original_index": 0,
+              "value": "联系过"
+            },
+            {
+              "helper_cell": "A98",
+              "source_sheet": "总数据表",
+              "source_cell": "B37",
+              "original_index": 1,
+              "value": "没有"
+            }
+          ],
+          "values": [
+            0.25,
+            0.75
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart15.xml",
+      "option_labels": [
+        "联系过",
+        "没有"
+      ]
+    },
+    {
+      "question": "Q6",
+      "sheet": "按养宠情况比较",
+      "anchor": "A179",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q6|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "非常不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B111",
+              "source_sheet": "总数据表",
+              "source_cell": "D42",
+              "original_index": 0,
+              "value": 0
+            },
+            {
+              "helper_cell": "B112",
+              "source_sheet": "总数据表",
+              "source_cell": "E42",
+              "original_index": 1,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A111",
+              "source_sheet": "总数据表",
+              "source_cell": "D41",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A112",
+              "source_sheet": "总数据表",
+              "source_cell": "E41",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0,
+            0
+          ]
+        },
+        {
+          "name": "比较不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C111",
+              "source_sheet": "总数据表",
+              "source_cell": "D43",
+              "original_index": 0,
+              "value": 0.46153846153846156
+            },
+            {
+              "helper_cell": "C112",
+              "source_sheet": "总数据表",
+              "source_cell": "E43",
+              "original_index": 1,
+              "value": 0.2
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A111",
+              "source_sheet": "总数据表",
+              "source_cell": "D41",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A112",
+              "source_sheet": "总数据表",
+              "source_cell": "E41",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.46153846153846156,
+            0.2
+          ]
+        },
+        {
+          "name": "一般",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D111",
+              "source_sheet": "总数据表",
+              "source_cell": "D44",
+              "original_index": 0,
+              "value": 0.15384615384615385
+            },
+            {
+              "helper_cell": "D112",
+              "source_sheet": "总数据表",
+              "source_cell": "E44",
+              "original_index": 1,
+              "value": 0.3333333333333333
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A111",
+              "source_sheet": "总数据表",
+              "source_cell": "D41",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A112",
+              "source_sheet": "总数据表",
+              "source_cell": "E41",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.15384615384615385,
+            0.3333333333333333
+          ]
+        },
+        {
+          "name": "比较满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E111",
+              "source_sheet": "总数据表",
+              "source_cell": "D45",
+              "original_index": 0,
+              "value": 0.07692307692307693
+            },
+            {
+              "helper_cell": "E112",
+              "source_sheet": "总数据表",
+              "source_cell": "E45",
+              "original_index": 1,
+              "value": 0.06666666666666667
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A111",
+              "source_sheet": "总数据表",
+              "source_cell": "D41",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A112",
+              "source_sheet": "总数据表",
+              "source_cell": "E41",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.07692307692307693,
+            0.06666666666666667
+          ]
+        },
+        {
+          "name": "非常满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F111",
+              "source_sheet": "总数据表",
+              "source_cell": "D46",
+              "original_index": 0,
+              "value": 0.3076923076923077
+            },
+            {
+              "helper_cell": "F112",
+              "source_sheet": "总数据表",
+              "source_cell": "E46",
+              "original_index": 1,
+              "value": 0.4
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A111",
+              "source_sheet": "总数据表",
+              "source_cell": "D41",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A112",
+              "source_sheet": "总数据表",
+              "source_cell": "E41",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.3076923076923077,
+            0.4
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart16.xml",
+      "option_labels": [
+        "养宠家庭",
+        "无宠家庭"
+      ]
+    },
+    {
+      "question": "Q7",
+      "sheet": "按养宠情况比较",
+      "anchor": "A208",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q7|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "贬损者（0—6分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B126",
+              "source_sheet": "总数据表",
+              "source_cell": "D65",
+              "original_index": 0,
+              "value": 0.45614035087719296
+            },
+            {
+              "helper_cell": "B127",
+              "source_sheet": "总数据表",
+              "source_cell": "E65",
+              "original_index": 1,
+              "value": 0.5
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A126",
+              "source_sheet": "总数据表",
+              "source_cell": "D52",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A127",
+              "source_sheet": "总数据表",
+              "source_cell": "E52",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.45614035087719296,
+            0.5
+          ]
+        },
+        {
+          "name": "中立者（7—8分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C126",
+              "source_sheet": "总数据表",
+              "source_cell": "D66",
+              "original_index": 0,
+              "value": 0.42105263157894735
+            },
+            {
+              "helper_cell": "C127",
+              "source_sheet": "总数据表",
+              "source_cell": "E66",
+              "original_index": 1,
+              "value": 0.3103448275862069
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A126",
+              "source_sheet": "总数据表",
+              "source_cell": "D52",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A127",
+              "source_sheet": "总数据表",
+              "source_cell": "E52",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.42105263157894735,
+            0.3103448275862069
+          ]
+        },
+        {
+          "name": "推荐者（9—10分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D126",
+              "source_sheet": "总数据表",
+              "source_cell": "D67",
+              "original_index": 0,
+              "value": 0.12280701754385964
+            },
+            {
+              "helper_cell": "D127",
+              "source_sheet": "总数据表",
+              "source_cell": "E67",
+              "original_index": 1,
+              "value": 0.1896551724137931
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A126",
+              "source_sheet": "总数据表",
+              "source_cell": "D52",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A127",
+              "source_sheet": "总数据表",
+              "source_cell": "E52",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.12280701754385964,
+            0.1896551724137931
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart17.xml",
+      "option_labels": [
+        "养宠家庭",
+        "无宠家庭"
+      ]
+    },
+    {
+      "question": "Q8",
+      "sheet": "按养宠情况比较",
+      "anchor": "A237",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q8|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "1分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B141",
+              "source_sheet": "总数据表",
+              "source_cell": "D73",
+              "original_index": 0,
+              "value": 0.15
+            },
+            {
+              "helper_cell": "B142",
+              "source_sheet": "总数据表",
+              "source_cell": "E73",
+              "original_index": 1,
+              "value": 0.11666666666666667
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A141",
+              "source_sheet": "总数据表",
+              "source_cell": "D72",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A142",
+              "source_sheet": "总数据表",
+              "source_cell": "E72",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.15,
+            0.11666666666666667
+          ]
+        },
+        {
+          "name": "2分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C141",
+              "source_sheet": "总数据表",
+              "source_cell": "D74",
+              "original_index": 0,
+              "value": 0.23333333333333334
+            },
+            {
+              "helper_cell": "C142",
+              "source_sheet": "总数据表",
+              "source_cell": "E74",
+              "original_index": 1,
+              "value": 0.2
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A141",
+              "source_sheet": "总数据表",
+              "source_cell": "D72",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A142",
+              "source_sheet": "总数据表",
+              "source_cell": "E72",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.23333333333333334,
+            0.2
+          ]
+        },
+        {
+          "name": "3分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D141",
+              "source_sheet": "总数据表",
+              "source_cell": "D75",
+              "original_index": 0,
+              "value": 0.31666666666666665
+            },
+            {
+              "helper_cell": "D142",
+              "source_sheet": "总数据表",
+              "source_cell": "E75",
+              "original_index": 1,
+              "value": 0.43333333333333335
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A141",
+              "source_sheet": "总数据表",
+              "source_cell": "D72",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A142",
+              "source_sheet": "总数据表",
+              "source_cell": "E72",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.31666666666666665,
+            0.43333333333333335
+          ]
+        },
+        {
+          "name": "4分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E141",
+              "source_sheet": "总数据表",
+              "source_cell": "D76",
+              "original_index": 0,
+              "value": 0.2
+            },
+            {
+              "helper_cell": "E142",
+              "source_sheet": "总数据表",
+              "source_cell": "E76",
+              "original_index": 1,
+              "value": 0.18333333333333332
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A141",
+              "source_sheet": "总数据表",
+              "source_cell": "D72",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A142",
+              "source_sheet": "总数据表",
+              "source_cell": "E72",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.2,
+            0.18333333333333332
+          ]
+        },
+        {
+          "name": "5分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F141",
+              "source_sheet": "总数据表",
+              "source_cell": "D77",
+              "original_index": 0,
+              "value": 0.1
+            },
+            {
+              "helper_cell": "F142",
+              "source_sheet": "总数据表",
+              "source_cell": "E77",
+              "original_index": 1,
+              "value": 0.06666666666666667
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A141",
+              "source_sheet": "总数据表",
+              "source_cell": "D72",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A142",
+              "source_sheet": "总数据表",
+              "source_cell": "E72",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.1,
+            0.06666666666666667
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart18.xml",
+      "option_labels": [
+        "养宠家庭",
+        "无宠家庭"
+      ]
+    },
+    {
+      "question": "Q9",
+      "sheet": "按养宠情况比较",
+      "anchor": "A266",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q9|按养宠情况比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "1分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B156",
+              "source_sheet": "总数据表",
+              "source_cell": "D84",
+              "original_index": 0,
+              "value": 0.10526315789473684
+            },
+            {
+              "helper_cell": "B157",
+              "source_sheet": "总数据表",
+              "source_cell": "E84",
+              "original_index": 1,
+              "value": 0.12280701754385964
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A156",
+              "source_sheet": "总数据表",
+              "source_cell": "D83",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A157",
+              "source_sheet": "总数据表",
+              "source_cell": "E83",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.10526315789473684,
+            0.12280701754385964
+          ]
+        },
+        {
+          "name": "2分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C156",
+              "source_sheet": "总数据表",
+              "source_cell": "D85",
+              "original_index": 0,
+              "value": 0.15789473684210525
+            },
+            {
+              "helper_cell": "C157",
+              "source_sheet": "总数据表",
+              "source_cell": "E85",
+              "original_index": 1,
+              "value": 0.12280701754385964
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A156",
+              "source_sheet": "总数据表",
+              "source_cell": "D83",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A157",
+              "source_sheet": "总数据表",
+              "source_cell": "E83",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.15789473684210525,
+            0.12280701754385964
+          ]
+        },
+        {
+          "name": "3分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D156",
+              "source_sheet": "总数据表",
+              "source_cell": "D86",
+              "original_index": 0,
+              "value": 0.21052631578947367
+            },
+            {
+              "helper_cell": "D157",
+              "source_sheet": "总数据表",
+              "source_cell": "E86",
+              "original_index": 1,
+              "value": 0.22807017543859648
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A156",
+              "source_sheet": "总数据表",
+              "source_cell": "D83",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A157",
+              "source_sheet": "总数据表",
+              "source_cell": "E83",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.21052631578947367,
+            0.22807017543859648
+          ]
+        },
+        {
+          "name": "4分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E156",
+              "source_sheet": "总数据表",
+              "source_cell": "D87",
+              "original_index": 0,
+              "value": 0.3508771929824561
+            },
+            {
+              "helper_cell": "E157",
+              "source_sheet": "总数据表",
+              "source_cell": "E87",
+              "original_index": 1,
+              "value": 0.2982456140350877
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A156",
+              "source_sheet": "总数据表",
+              "source_cell": "D83",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A157",
+              "source_sheet": "总数据表",
+              "source_cell": "E83",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.3508771929824561,
+            0.2982456140350877
+          ]
+        },
+        {
+          "name": "5分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F156",
+              "source_sheet": "总数据表",
+              "source_cell": "D88",
+              "original_index": 0,
+              "value": 0.17543859649122806
+            },
+            {
+              "helper_cell": "F157",
+              "source_sheet": "总数据表",
+              "source_cell": "E88",
+              "original_index": 1,
+              "value": 0.22807017543859648
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A156",
+              "source_sheet": "总数据表",
+              "source_cell": "D83",
+              "original_index": 0,
+              "value": "养宠家庭"
+            },
+            {
+              "helper_cell": "A157",
+              "source_sheet": "总数据表",
+              "source_cell": "E83",
+              "original_index": 1,
+              "value": "无宠家庭"
+            }
+          ],
+          "values": [
+            0.17543859649122806,
+            0.22807017543859648
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart19.xml",
+      "option_labels": [
+        "养宠家庭",
+        "无宠家庭"
+      ]
+    },
+    {
+      "question": "Q1",
+      "sheet": "按使用频率比较",
+      "anchor": "A5",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q1|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "每周1—2天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B12",
+              "source_sheet": "总数据表",
+              "source_cell": "F3",
+              "original_index": 0,
+              "value": 0.34375
+            },
+            {
+              "helper_cell": "B13",
+              "source_sheet": "总数据表",
+              "source_cell": "F4",
+              "original_index": 1,
+              "value": 0.65625
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A12",
+              "source_sheet": "总数据表",
+              "source_cell": "B3",
+              "original_index": 0,
+              "value": "养宠"
+            },
+            {
+              "helper_cell": "A13",
+              "source_sheet": "总数据表",
+              "source_cell": "B4",
+              "original_index": 1,
+              "value": "无宠"
+            }
+          ],
+          "values": [
+            0.34375,
+            0.65625
+          ]
+        },
+        {
+          "name": "每周3—4天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C12",
+              "source_sheet": "总数据表",
+              "source_cell": "G3",
+              "original_index": 0,
+              "value": 0.37777777777777777
+            },
+            {
+              "helper_cell": "C13",
+              "source_sheet": "总数据表",
+              "source_cell": "G4",
+              "original_index": 1,
+              "value": 0.6222222222222222
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A12",
+              "source_sheet": "总数据表",
+              "source_cell": "B3",
+              "original_index": 0,
+              "value": "养宠"
+            },
+            {
+              "helper_cell": "A13",
+              "source_sheet": "总数据表",
+              "source_cell": "B4",
+              "original_index": 1,
+              "value": "无宠"
+            }
+          ],
+          "values": [
+            0.37777777777777777,
+            0.6222222222222222
+          ]
+        },
+        {
+          "name": "每周5—7天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D12",
+              "source_sheet": "总数据表",
+              "source_cell": "H3",
+              "original_index": 0,
+              "value": 0.7441860465116279
+            },
+            {
+              "helper_cell": "D13",
+              "source_sheet": "总数据表",
+              "source_cell": "H4",
+              "original_index": 1,
+              "value": 0.2558139534883721
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A12",
+              "source_sheet": "总数据表",
+              "source_cell": "B3",
+              "original_index": 0,
+              "value": "养宠"
+            },
+            {
+              "helper_cell": "A13",
+              "source_sheet": "总数据表",
+              "source_cell": "B4",
+              "original_index": 1,
+              "value": "无宠"
+            }
+          ],
+          "values": [
+            0.7441860465116279,
+            0.2558139534883721
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart20.xml",
+      "option_labels": [
+        "养宠",
+        "无宠"
+      ]
+    },
+    {
+      "question": "Q2",
+      "sheet": "按使用频率比较",
+      "anchor": "A34",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q2|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "每周1—2天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B29",
+              "source_sheet": "总数据表",
+              "source_cell": "F9",
+              "original_index": 0,
+              "value": 1
+            },
+            {
+              "helper_cell": "B30",
+              "source_sheet": "总数据表",
+              "source_cell": "F10",
+              "original_index": 1,
+              "value": 0
+            },
+            {
+              "helper_cell": "B31",
+              "source_sheet": "总数据表",
+              "source_cell": "F11",
+              "original_index": 2,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A29",
+              "source_sheet": "总数据表",
+              "source_cell": "B9",
+              "original_index": 0,
+              "value": "1—2天"
+            },
+            {
+              "helper_cell": "A30",
+              "source_sheet": "总数据表",
+              "source_cell": "B10",
+              "original_index": 1,
+              "value": "3—4天"
+            },
+            {
+              "helper_cell": "A31",
+              "source_sheet": "总数据表",
+              "source_cell": "B11",
+              "original_index": 2,
+              "value": "5—7天"
+            }
+          ],
+          "values": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "每周3—4天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C29",
+              "source_sheet": "总数据表",
+              "source_cell": "G9",
+              "original_index": 0,
+              "value": 0
+            },
+            {
+              "helper_cell": "C30",
+              "source_sheet": "总数据表",
+              "source_cell": "G10",
+              "original_index": 1,
+              "value": 1
+            },
+            {
+              "helper_cell": "C31",
+              "source_sheet": "总数据表",
+              "source_cell": "G11",
+              "original_index": 2,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A29",
+              "source_sheet": "总数据表",
+              "source_cell": "B9",
+              "original_index": 0,
+              "value": "1—2天"
+            },
+            {
+              "helper_cell": "A30",
+              "source_sheet": "总数据表",
+              "source_cell": "B10",
+              "original_index": 1,
+              "value": "3—4天"
+            },
+            {
+              "helper_cell": "A31",
+              "source_sheet": "总数据表",
+              "source_cell": "B11",
+              "original_index": 2,
+              "value": "5—7天"
+            }
+          ],
+          "values": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "name": "每周5—7天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D29",
+              "source_sheet": "总数据表",
+              "source_cell": "H9",
+              "original_index": 0,
+              "value": 0
+            },
+            {
+              "helper_cell": "D30",
+              "source_sheet": "总数据表",
+              "source_cell": "H10",
+              "original_index": 1,
+              "value": 0
+            },
+            {
+              "helper_cell": "D31",
+              "source_sheet": "总数据表",
+              "source_cell": "H11",
+              "original_index": 2,
+              "value": 1
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A29",
+              "source_sheet": "总数据表",
+              "source_cell": "B9",
+              "original_index": 0,
+              "value": "1—2天"
+            },
+            {
+              "helper_cell": "A30",
+              "source_sheet": "总数据表",
+              "source_cell": "B10",
+              "original_index": 1,
+              "value": "3—4天"
+            },
+            {
+              "helper_cell": "A31",
+              "source_sheet": "总数据表",
+              "source_cell": "B11",
+              "original_index": 2,
+              "value": "5—7天"
+            }
+          ],
+          "values": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart21.xml",
+      "option_labels": [
+        "1—2天",
+        "3—4天",
+        "5—7天"
+      ]
+    },
+    {
+      "question": "Q3",
+      "sheet": "按使用频率比较",
+      "anchor": "A63",
+      "style": "bar",
+      "sort_mode": "group_descending",
+      "axis_group": "Q3|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "每周1—2天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B56",
+              "source_sheet": "总数据表",
+              "source_cell": "F16",
+              "original_index": 0,
+              "value": 0.36666666666666664
+            },
+            {
+              "helper_cell": "B57",
+              "source_sheet": "总数据表",
+              "source_cell": "F17",
+              "original_index": 1,
+              "value": 0.3333333333333333
+            },
+            {
+              "helper_cell": "B58",
+              "source_sheet": "总数据表",
+              "source_cell": "F19",
+              "original_index": 3,
+              "value": 0.26666666666666666
+            },
+            {
+              "helper_cell": "B59",
+              "source_sheet": "总数据表",
+              "source_cell": "F18",
+              "original_index": 2,
+              "value": 0.2
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A56",
+              "source_sheet": "总数据表",
+              "source_cell": "B16",
+              "original_index": 0,
+              "value": "毛发缠绕"
+            },
+            {
+              "helper_cell": "A57",
+              "source_sheet": "总数据表",
+              "source_cell": "B17",
+              "original_index": 1,
+              "value": "边角清洁不净"
+            },
+            {
+              "helper_cell": "A58",
+              "source_sheet": "总数据表",
+              "source_cell": "B19",
+              "original_index": 3,
+              "value": "清洗维护费时"
+            },
+            {
+              "helper_cell": "A59",
+              "source_sheet": "总数据表",
+              "source_cell": "B18",
+              "original_index": 2,
+              "value": "噪音影响"
+            }
+          ],
+          "values": [
+            0.36666666666666664,
+            0.3333333333333333,
+            0.26666666666666666,
+            0.2
+          ]
+        }
+      ],
+      "reading_task": "比较多选项选择比例",
+      "chart_part": "xl/drawings/charts/chart22.xml",
+      "option_indices": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "option_labels": [
+        "毛发缠绕",
+        "边角清洁不净",
+        "清洗维护费时",
+        "噪音影响"
+      ]
+    },
+    {
+      "question": "Q3",
+      "sheet": "按使用频率比较",
+      "anchor": "A92",
+      "style": "bar",
+      "sort_mode": "group_descending",
+      "axis_group": "Q3|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "每周3—4天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B63",
+              "source_sheet": "总数据表",
+              "source_cell": "G16",
+              "original_index": 0,
+              "value": 0.4523809523809524
+            },
+            {
+              "helper_cell": "B64",
+              "source_sheet": "总数据表",
+              "source_cell": "G17",
+              "original_index": 1,
+              "value": 0.40476190476190477
+            },
+            {
+              "helper_cell": "B65",
+              "source_sheet": "总数据表",
+              "source_cell": "G19",
+              "original_index": 3,
+              "value": 0.3333333333333333
+            },
+            {
+              "helper_cell": "B66",
+              "source_sheet": "总数据表",
+              "source_cell": "G18",
+              "original_index": 2,
+              "value": 0.23809523809523808
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A63",
+              "source_sheet": "总数据表",
+              "source_cell": "B16",
+              "original_index": 0,
+              "value": "毛发缠绕"
+            },
+            {
+              "helper_cell": "A64",
+              "source_sheet": "总数据表",
+              "source_cell": "B17",
+              "original_index": 1,
+              "value": "边角清洁不净"
+            },
+            {
+              "helper_cell": "A65",
+              "source_sheet": "总数据表",
+              "source_cell": "B19",
+              "original_index": 3,
+              "value": "清洗维护费时"
+            },
+            {
+              "helper_cell": "A66",
+              "source_sheet": "总数据表",
+              "source_cell": "B18",
+              "original_index": 2,
+              "value": "噪音影响"
+            }
+          ],
+          "values": [
+            0.4523809523809524,
+            0.40476190476190477,
+            0.3333333333333333,
+            0.23809523809523808
+          ]
+        }
+      ],
+      "reading_task": "比较多选项选择比例",
+      "chart_part": "xl/drawings/charts/chart23.xml",
+      "option_indices": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "option_labels": [
+        "毛发缠绕",
+        "边角清洁不净",
+        "清洗维护费时",
+        "噪音影响"
+      ]
+    },
+    {
+      "question": "Q3",
+      "sheet": "按使用频率比较",
+      "anchor": "A121",
+      "style": "bar",
+      "sort_mode": "group_descending",
+      "axis_group": "Q3|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "每周5—7天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B70",
+              "source_sheet": "总数据表",
+              "source_cell": "H16",
+              "original_index": 0,
+              "value": 0.5952380952380952
+            },
+            {
+              "helper_cell": "B71",
+              "source_sheet": "总数据表",
+              "source_cell": "H19",
+              "original_index": 3,
+              "value": 0.40476190476190477
+            },
+            {
+              "helper_cell": "B72",
+              "source_sheet": "总数据表",
+              "source_cell": "H17",
+              "original_index": 1,
+              "value": 0.38095238095238093
+            },
+            {
+              "helper_cell": "B73",
+              "source_sheet": "总数据表",
+              "source_cell": "H18",
+              "original_index": 2,
+              "value": 0.19047619047619047
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A70",
+              "source_sheet": "总数据表",
+              "source_cell": "B16",
+              "original_index": 0,
+              "value": "毛发缠绕"
+            },
+            {
+              "helper_cell": "A71",
+              "source_sheet": "总数据表",
+              "source_cell": "B19",
+              "original_index": 3,
+              "value": "清洗维护费时"
+            },
+            {
+              "helper_cell": "A72",
+              "source_sheet": "总数据表",
+              "source_cell": "B17",
+              "original_index": 1,
+              "value": "边角清洁不净"
+            },
+            {
+              "helper_cell": "A73",
+              "source_sheet": "总数据表",
+              "source_cell": "B18",
+              "original_index": 2,
+              "value": "噪音影响"
+            }
+          ],
+          "values": [
+            0.5952380952380952,
+            0.40476190476190477,
+            0.38095238095238093,
+            0.19047619047619047
+          ]
+        }
+      ],
+      "reading_task": "比较多选项选择比例",
+      "chart_part": "xl/drawings/charts/chart24.xml",
+      "option_indices": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "option_labels": [
+        "毛发缠绕",
+        "清洗维护费时",
+        "边角清洁不净",
+        "噪音影响"
+      ]
+    },
+    {
+      "question": "Q4",
+      "sheet": "按使用频率比较",
+      "anchor": "A150",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q4|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "非常不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B86",
+              "source_sheet": "总数据表",
+              "source_cell": "F25",
+              "original_index": 0,
+              "value": 0.2
+            },
+            {
+              "helper_cell": "B87",
+              "source_sheet": "总数据表",
+              "source_cell": "G25",
+              "original_index": 1,
+              "value": 0.13636363636363635
+            },
+            {
+              "helper_cell": "B88",
+              "source_sheet": "总数据表",
+              "source_cell": "H25",
+              "original_index": 2,
+              "value": 0.11904761904761904
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A86",
+              "source_sheet": "总数据表",
+              "source_cell": "F24",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A87",
+              "source_sheet": "总数据表",
+              "source_cell": "G24",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A88",
+              "source_sheet": "总数据表",
+              "source_cell": "H24",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.2,
+            0.13636363636363635,
+            0.11904761904761904
+          ]
+        },
+        {
+          "name": "比较不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C86",
+              "source_sheet": "总数据表",
+              "source_cell": "F26",
+              "original_index": 0,
+              "value": 0.1
+            },
+            {
+              "helper_cell": "C87",
+              "source_sheet": "总数据表",
+              "source_cell": "G26",
+              "original_index": 1,
+              "value": 0.11363636363636363
+            },
+            {
+              "helper_cell": "C88",
+              "source_sheet": "总数据表",
+              "source_cell": "H26",
+              "original_index": 2,
+              "value": 0.16666666666666666
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A86",
+              "source_sheet": "总数据表",
+              "source_cell": "F24",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A87",
+              "source_sheet": "总数据表",
+              "source_cell": "G24",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A88",
+              "source_sheet": "总数据表",
+              "source_cell": "H24",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.1,
+            0.11363636363636363,
+            0.16666666666666666
+          ]
+        },
+        {
+          "name": "一般",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D86",
+              "source_sheet": "总数据表",
+              "source_cell": "F27",
+              "original_index": 0,
+              "value": 0.16666666666666666
+            },
+            {
+              "helper_cell": "D87",
+              "source_sheet": "总数据表",
+              "source_cell": "G27",
+              "original_index": 1,
+              "value": 0.1590909090909091
+            },
+            {
+              "helper_cell": "D88",
+              "source_sheet": "总数据表",
+              "source_cell": "H27",
+              "original_index": 2,
+              "value": 0.2857142857142857
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A86",
+              "source_sheet": "总数据表",
+              "source_cell": "F24",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A87",
+              "source_sheet": "总数据表",
+              "source_cell": "G24",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A88",
+              "source_sheet": "总数据表",
+              "source_cell": "H24",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.16666666666666666,
+            0.1590909090909091,
+            0.2857142857142857
+          ]
+        },
+        {
+          "name": "比较满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E86",
+              "source_sheet": "总数据表",
+              "source_cell": "F28",
+              "original_index": 0,
+              "value": 0.3333333333333333
+            },
+            {
+              "helper_cell": "E87",
+              "source_sheet": "总数据表",
+              "source_cell": "G28",
+              "original_index": 1,
+              "value": 0.36363636363636365
+            },
+            {
+              "helper_cell": "E88",
+              "source_sheet": "总数据表",
+              "source_cell": "H28",
+              "original_index": 2,
+              "value": 0.2857142857142857
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A86",
+              "source_sheet": "总数据表",
+              "source_cell": "F24",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A87",
+              "source_sheet": "总数据表",
+              "source_cell": "G24",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A88",
+              "source_sheet": "总数据表",
+              "source_cell": "H24",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.3333333333333333,
+            0.36363636363636365,
+            0.2857142857142857
+          ]
+        },
+        {
+          "name": "非常满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F86",
+              "source_sheet": "总数据表",
+              "source_cell": "F29",
+              "original_index": 0,
+              "value": 0.2
+            },
+            {
+              "helper_cell": "F87",
+              "source_sheet": "总数据表",
+              "source_cell": "G29",
+              "original_index": 1,
+              "value": 0.22727272727272727
+            },
+            {
+              "helper_cell": "F88",
+              "source_sheet": "总数据表",
+              "source_cell": "H29",
+              "original_index": 2,
+              "value": 0.14285714285714285
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A86",
+              "source_sheet": "总数据表",
+              "source_cell": "F24",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A87",
+              "source_sheet": "总数据表",
+              "source_cell": "G24",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A88",
+              "source_sheet": "总数据表",
+              "source_cell": "H24",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.2,
+            0.22727272727272727,
+            0.14285714285714285
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart25.xml",
+      "option_labels": [
+        "每周1—2天",
+        "每周3—4天",
+        "每周5—7天"
+      ]
+    },
+    {
+      "question": "Q5",
+      "sheet": "按使用频率比较",
+      "anchor": "A179",
+      "style": "column",
+      "sort_mode": "original",
+      "axis_group": "Q5|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "每周1—2天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B102",
+              "source_sheet": "总数据表",
+              "source_cell": "F36",
+              "original_index": 0,
+              "value": 0.25
+            },
+            {
+              "helper_cell": "B103",
+              "source_sheet": "总数据表",
+              "source_cell": "F37",
+              "original_index": 1,
+              "value": 0.75
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A102",
+              "source_sheet": "总数据表",
+              "source_cell": "B36",
+              "original_index": 0,
+              "value": "联系过"
+            },
+            {
+              "helper_cell": "A103",
+              "source_sheet": "总数据表",
+              "source_cell": "B37",
+              "original_index": 1,
+              "value": "没有"
+            }
+          ],
+          "values": [
+            0.25,
+            0.75
+          ]
+        },
+        {
+          "name": "每周3—4天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C102",
+              "source_sheet": "总数据表",
+              "source_cell": "G36",
+              "original_index": 0,
+              "value": 0.24444444444444444
+            },
+            {
+              "helper_cell": "C103",
+              "source_sheet": "总数据表",
+              "source_cell": "G37",
+              "original_index": 1,
+              "value": 0.7555555555555555
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A102",
+              "source_sheet": "总数据表",
+              "source_cell": "B36",
+              "original_index": 0,
+              "value": "联系过"
+            },
+            {
+              "helper_cell": "A103",
+              "source_sheet": "总数据表",
+              "source_cell": "B37",
+              "original_index": 1,
+              "value": "没有"
+            }
+          ],
+          "values": [
+            0.24444444444444444,
+            0.7555555555555555
+          ]
+        },
+        {
+          "name": "每周5—7天",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D102",
+              "source_sheet": "总数据表",
+              "source_cell": "H36",
+              "original_index": 0,
+              "value": 0.2558139534883721
+            },
+            {
+              "helper_cell": "D103",
+              "source_sheet": "总数据表",
+              "source_cell": "H37",
+              "original_index": 1,
+              "value": 0.7441860465116279
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A102",
+              "source_sheet": "总数据表",
+              "source_cell": "B36",
+              "original_index": 0,
+              "value": "联系过"
+            },
+            {
+              "helper_cell": "A103",
+              "source_sheet": "总数据表",
+              "source_cell": "B37",
+              "original_index": 1,
+              "value": "没有"
+            }
+          ],
+          "values": [
+            0.2558139534883721,
+            0.7441860465116279
+          ]
+        }
+      ],
+      "reading_task": "比较有序类别比例",
+      "chart_part": "xl/drawings/charts/chart26.xml",
+      "option_labels": [
+        "联系过",
+        "没有"
+      ]
+    },
+    {
+      "question": "Q6",
+      "sheet": "按使用频率比较",
+      "anchor": "A208",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q6|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "非常不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B116",
+              "source_sheet": "总数据表",
+              "source_cell": "F42",
+              "original_index": 0,
+              "value": 0
+            },
+            {
+              "helper_cell": "B117",
+              "source_sheet": "总数据表",
+              "source_cell": "G42",
+              "original_index": 1,
+              "value": 0
+            },
+            {
+              "helper_cell": "B118",
+              "source_sheet": "总数据表",
+              "source_cell": "H42",
+              "original_index": 2,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A116",
+              "source_sheet": "总数据表",
+              "source_cell": "F41",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A117",
+              "source_sheet": "总数据表",
+              "source_cell": "G41",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A118",
+              "source_sheet": "总数据表",
+              "source_cell": "H41",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "比较不满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C116",
+              "source_sheet": "总数据表",
+              "source_cell": "F43",
+              "original_index": 0,
+              "value": 0.42857142857142855
+            },
+            {
+              "helper_cell": "C117",
+              "source_sheet": "总数据表",
+              "source_cell": "G43",
+              "original_index": 1,
+              "value": 0.18181818181818182
+            },
+            {
+              "helper_cell": "C118",
+              "source_sheet": "总数据表",
+              "source_cell": "H43",
+              "original_index": 2,
+              "value": 0.4
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A116",
+              "source_sheet": "总数据表",
+              "source_cell": "F41",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A117",
+              "source_sheet": "总数据表",
+              "source_cell": "G41",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A118",
+              "source_sheet": "总数据表",
+              "source_cell": "H41",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.42857142857142855,
+            0.18181818181818182,
+            0.4
+          ]
+        },
+        {
+          "name": "一般",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D116",
+              "source_sheet": "总数据表",
+              "source_cell": "F44",
+              "original_index": 0,
+              "value": 0.14285714285714285
+            },
+            {
+              "helper_cell": "D117",
+              "source_sheet": "总数据表",
+              "source_cell": "G44",
+              "original_index": 1,
+              "value": 0.2727272727272727
+            },
+            {
+              "helper_cell": "D118",
+              "source_sheet": "总数据表",
+              "source_cell": "H44",
+              "original_index": 2,
+              "value": 0.3
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A116",
+              "source_sheet": "总数据表",
+              "source_cell": "F41",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A117",
+              "source_sheet": "总数据表",
+              "source_cell": "G41",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A118",
+              "source_sheet": "总数据表",
+              "source_cell": "H41",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.14285714285714285,
+            0.2727272727272727,
+            0.3
+          ]
+        },
+        {
+          "name": "比较满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E116",
+              "source_sheet": "总数据表",
+              "source_cell": "F45",
+              "original_index": 0,
+              "value": 0.14285714285714285
+            },
+            {
+              "helper_cell": "E117",
+              "source_sheet": "总数据表",
+              "source_cell": "G45",
+              "original_index": 1,
+              "value": 0.09090909090909091
+            },
+            {
+              "helper_cell": "E118",
+              "source_sheet": "总数据表",
+              "source_cell": "H45",
+              "original_index": 2,
+              "value": 0
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A116",
+              "source_sheet": "总数据表",
+              "source_cell": "F41",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A117",
+              "source_sheet": "总数据表",
+              "source_cell": "G41",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A118",
+              "source_sheet": "总数据表",
+              "source_cell": "H41",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.14285714285714285,
+            0.09090909090909091,
+            0
+          ]
+        },
+        {
+          "name": "非常满意",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F116",
+              "source_sheet": "总数据表",
+              "source_cell": "F46",
+              "original_index": 0,
+              "value": 0.2857142857142857
+            },
+            {
+              "helper_cell": "F117",
+              "source_sheet": "总数据表",
+              "source_cell": "G46",
+              "original_index": 1,
+              "value": 0.45454545454545453
+            },
+            {
+              "helper_cell": "F118",
+              "source_sheet": "总数据表",
+              "source_cell": "H46",
+              "original_index": 2,
+              "value": 0.3
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A116",
+              "source_sheet": "总数据表",
+              "source_cell": "F41",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A117",
+              "source_sheet": "总数据表",
+              "source_cell": "G41",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A118",
+              "source_sheet": "总数据表",
+              "source_cell": "H41",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.2857142857142857,
+            0.45454545454545453,
+            0.3
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart27.xml",
+      "option_labels": [
+        "每周1—2天",
+        "每周3—4天",
+        "每周5—7天"
+      ]
+    },
+    {
+      "question": "Q7",
+      "sheet": "按使用频率比较",
+      "anchor": "A237",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q7|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "贬损者（0—6分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B131",
+              "source_sheet": "总数据表",
+              "source_cell": "F65",
+              "original_index": 0,
+              "value": 0.5666666666666667
+            },
+            {
+              "helper_cell": "B132",
+              "source_sheet": "总数据表",
+              "source_cell": "G65",
+              "original_index": 1,
+              "value": 0.40909090909090906
+            },
+            {
+              "helper_cell": "B133",
+              "source_sheet": "总数据表",
+              "source_cell": "H65",
+              "original_index": 2,
+              "value": 0.4878048780487805
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A131",
+              "source_sheet": "总数据表",
+              "source_cell": "F52",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A132",
+              "source_sheet": "总数据表",
+              "source_cell": "G52",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A133",
+              "source_sheet": "总数据表",
+              "source_cell": "H52",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.5666666666666667,
+            0.40909090909090906,
+            0.4878048780487805
+          ]
+        },
+        {
+          "name": "中立者（7—8分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C131",
+              "source_sheet": "总数据表",
+              "source_cell": "F66",
+              "original_index": 0,
+              "value": 0.4
+            },
+            {
+              "helper_cell": "C132",
+              "source_sheet": "总数据表",
+              "source_cell": "G66",
+              "original_index": 1,
+              "value": 0.36363636363636365
+            },
+            {
+              "helper_cell": "C133",
+              "source_sheet": "总数据表",
+              "source_cell": "H66",
+              "original_index": 2,
+              "value": 0.3414634146341463
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A131",
+              "source_sheet": "总数据表",
+              "source_cell": "F52",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A132",
+              "source_sheet": "总数据表",
+              "source_cell": "G52",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A133",
+              "source_sheet": "总数据表",
+              "source_cell": "H52",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.4,
+            0.36363636363636365,
+            0.3414634146341463
+          ]
+        },
+        {
+          "name": "推荐者（9—10分）",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D131",
+              "source_sheet": "总数据表",
+              "source_cell": "F67",
+              "original_index": 0,
+              "value": 0.03333333333333333
+            },
+            {
+              "helper_cell": "D132",
+              "source_sheet": "总数据表",
+              "source_cell": "G67",
+              "original_index": 1,
+              "value": 0.22727272727272727
+            },
+            {
+              "helper_cell": "D133",
+              "source_sheet": "总数据表",
+              "source_cell": "H67",
+              "original_index": 2,
+              "value": 0.17073170731707316
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A131",
+              "source_sheet": "总数据表",
+              "source_cell": "F52",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A132",
+              "source_sheet": "总数据表",
+              "source_cell": "G52",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A133",
+              "source_sheet": "总数据表",
+              "source_cell": "H52",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.03333333333333333,
+            0.22727272727272727,
+            0.17073170731707316
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart28.xml",
+      "option_labels": [
+        "每周1—2天",
+        "每周3—4天",
+        "每周5—7天"
+      ]
+    },
+    {
+      "question": "Q8",
+      "sheet": "按使用频率比较",
+      "anchor": "A266",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q8|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "1分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B146",
+              "source_sheet": "总数据表",
+              "source_cell": "F73",
+              "original_index": 0,
+              "value": 0.125
+            },
+            {
+              "helper_cell": "B147",
+              "source_sheet": "总数据表",
+              "source_cell": "G73",
+              "original_index": 1,
+              "value": 0.1111111111111111
+            },
+            {
+              "helper_cell": "B148",
+              "source_sheet": "总数据表",
+              "source_cell": "H73",
+              "original_index": 2,
+              "value": 0.16279069767441862
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A146",
+              "source_sheet": "总数据表",
+              "source_cell": "F72",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A147",
+              "source_sheet": "总数据表",
+              "source_cell": "G72",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A148",
+              "source_sheet": "总数据表",
+              "source_cell": "H72",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.125,
+            0.1111111111111111,
+            0.16279069767441862
+          ]
+        },
+        {
+          "name": "2分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C146",
+              "source_sheet": "总数据表",
+              "source_cell": "F74",
+              "original_index": 0,
+              "value": 0.21875
+            },
+            {
+              "helper_cell": "C147",
+              "source_sheet": "总数据表",
+              "source_cell": "G74",
+              "original_index": 1,
+              "value": 0.26666666666666666
+            },
+            {
+              "helper_cell": "C148",
+              "source_sheet": "总数据表",
+              "source_cell": "H74",
+              "original_index": 2,
+              "value": 0.16279069767441862
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A146",
+              "source_sheet": "总数据表",
+              "source_cell": "F72",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A147",
+              "source_sheet": "总数据表",
+              "source_cell": "G72",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A148",
+              "source_sheet": "总数据表",
+              "source_cell": "H72",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.21875,
+            0.26666666666666666,
+            0.16279069767441862
+          ]
+        },
+        {
+          "name": "3分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D146",
+              "source_sheet": "总数据表",
+              "source_cell": "F75",
+              "original_index": 0,
+              "value": 0.40625
+            },
+            {
+              "helper_cell": "D147",
+              "source_sheet": "总数据表",
+              "source_cell": "G75",
+              "original_index": 1,
+              "value": 0.35555555555555557
+            },
+            {
+              "helper_cell": "D148",
+              "source_sheet": "总数据表",
+              "source_cell": "H75",
+              "original_index": 2,
+              "value": 0.37209302325581395
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A146",
+              "source_sheet": "总数据表",
+              "source_cell": "F72",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A147",
+              "source_sheet": "总数据表",
+              "source_cell": "G72",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A148",
+              "source_sheet": "总数据表",
+              "source_cell": "H72",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.40625,
+            0.35555555555555557,
+            0.37209302325581395
+          ]
+        },
+        {
+          "name": "4分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E146",
+              "source_sheet": "总数据表",
+              "source_cell": "F76",
+              "original_index": 0,
+              "value": 0.21875
+            },
+            {
+              "helper_cell": "E147",
+              "source_sheet": "总数据表",
+              "source_cell": "G76",
+              "original_index": 1,
+              "value": 0.15555555555555556
+            },
+            {
+              "helper_cell": "E148",
+              "source_sheet": "总数据表",
+              "source_cell": "H76",
+              "original_index": 2,
+              "value": 0.20930232558139536
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A146",
+              "source_sheet": "总数据表",
+              "source_cell": "F72",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A147",
+              "source_sheet": "总数据表",
+              "source_cell": "G72",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A148",
+              "source_sheet": "总数据表",
+              "source_cell": "H72",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.21875,
+            0.15555555555555556,
+            0.20930232558139536
+          ]
+        },
+        {
+          "name": "5分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F146",
+              "source_sheet": "总数据表",
+              "source_cell": "F77",
+              "original_index": 0,
+              "value": 0.03125
+            },
+            {
+              "helper_cell": "F147",
+              "source_sheet": "总数据表",
+              "source_cell": "G77",
+              "original_index": 1,
+              "value": 0.1111111111111111
+            },
+            {
+              "helper_cell": "F148",
+              "source_sheet": "总数据表",
+              "source_cell": "H77",
+              "original_index": 2,
+              "value": 0.09302325581395349
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A146",
+              "source_sheet": "总数据表",
+              "source_cell": "F72",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A147",
+              "source_sheet": "总数据表",
+              "source_cell": "G72",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A148",
+              "source_sheet": "总数据表",
+              "source_cell": "H72",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.03125,
+            0.1111111111111111,
+            0.09302325581395349
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart29.xml",
+      "option_labels": [
+        "每周1—2天",
+        "每周3—4天",
+        "每周5—7天"
+      ]
+    },
+    {
+      "question": "Q9",
+      "sheet": "按使用频率比较",
+      "anchor": "A295",
+      "style": "structure",
+      "sort_mode": "original",
+      "axis_group": "Q9|按使用频率比较|proportion",
+      "axis_domain": "proportion",
+      "axis_limits": [
+        0,
+        1
+      ],
+      "series": [
+        {
+          "name": "1分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "B161",
+              "source_sheet": "总数据表",
+              "source_cell": "F84",
+              "original_index": 0,
+              "value": 0.12903225806451613
+            },
+            {
+              "helper_cell": "B162",
+              "source_sheet": "总数据表",
+              "source_cell": "G84",
+              "original_index": 1,
+              "value": 0.09523809523809523
+            },
+            {
+              "helper_cell": "B163",
+              "source_sheet": "总数据表",
+              "source_cell": "H84",
+              "original_index": 2,
+              "value": 0.12195121951219512
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A161",
+              "source_sheet": "总数据表",
+              "source_cell": "F83",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A162",
+              "source_sheet": "总数据表",
+              "source_cell": "G83",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A163",
+              "source_sheet": "总数据表",
+              "source_cell": "H83",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.12903225806451613,
+            0.09523809523809523,
+            0.12195121951219512
+          ]
+        },
+        {
+          "name": "2分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "C161",
+              "source_sheet": "总数据表",
+              "source_cell": "F85",
+              "original_index": 0,
+              "value": 0.06451612903225806
+            },
+            {
+              "helper_cell": "C162",
+              "source_sheet": "总数据表",
+              "source_cell": "G85",
+              "original_index": 1,
+              "value": 0.16666666666666666
+            },
+            {
+              "helper_cell": "C163",
+              "source_sheet": "总数据表",
+              "source_cell": "H85",
+              "original_index": 2,
+              "value": 0.17073170731707318
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A161",
+              "source_sheet": "总数据表",
+              "source_cell": "F83",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A162",
+              "source_sheet": "总数据表",
+              "source_cell": "G83",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A163",
+              "source_sheet": "总数据表",
+              "source_cell": "H83",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.06451612903225806,
+            0.16666666666666666,
+            0.17073170731707318
+          ]
+        },
+        {
+          "name": "3分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "D161",
+              "source_sheet": "总数据表",
+              "source_cell": "F86",
+              "original_index": 0,
+              "value": 0.2903225806451613
+            },
+            {
+              "helper_cell": "D162",
+              "source_sheet": "总数据表",
+              "source_cell": "G86",
+              "original_index": 1,
+              "value": 0.21428571428571427
+            },
+            {
+              "helper_cell": "D163",
+              "source_sheet": "总数据表",
+              "source_cell": "H86",
+              "original_index": 2,
+              "value": 0.17073170731707318
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A161",
+              "source_sheet": "总数据表",
+              "source_cell": "F83",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A162",
+              "source_sheet": "总数据表",
+              "source_cell": "G83",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A163",
+              "source_sheet": "总数据表",
+              "source_cell": "H83",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.2903225806451613,
+            0.21428571428571427,
+            0.17073170731707318
+          ]
+        },
+        {
+          "name": "4分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "E161",
+              "source_sheet": "总数据表",
+              "source_cell": "F87",
+              "original_index": 0,
+              "value": 0.25806451612903225
+            },
+            {
+              "helper_cell": "E162",
+              "source_sheet": "总数据表",
+              "source_cell": "G87",
+              "original_index": 1,
+              "value": 0.2619047619047619
+            },
+            {
+              "helper_cell": "E163",
+              "source_sheet": "总数据表",
+              "source_cell": "H87",
+              "original_index": 2,
+              "value": 0.43902439024390244
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A161",
+              "source_sheet": "总数据表",
+              "source_cell": "F83",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A162",
+              "source_sheet": "总数据表",
+              "source_cell": "G83",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A163",
+              "source_sheet": "总数据表",
+              "source_cell": "H83",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.25806451612903225,
+            0.2619047619047619,
+            0.43902439024390244
+          ]
+        },
+        {
+          "name": "5分",
+          "helper_sheet": "图表引用数据",
+          "links": [
+            {
+              "helper_cell": "F161",
+              "source_sheet": "总数据表",
+              "source_cell": "F88",
+              "original_index": 0,
+              "value": 0.25806451612903225
+            },
+            {
+              "helper_cell": "F162",
+              "source_sheet": "总数据表",
+              "source_cell": "G88",
+              "original_index": 1,
+              "value": 0.2619047619047619
+            },
+            {
+              "helper_cell": "F163",
+              "source_sheet": "总数据表",
+              "source_cell": "H88",
+              "original_index": 2,
+              "value": 0.0975609756097561
+            }
+          ],
+          "category_links": [
+            {
+              "helper_cell": "A161",
+              "source_sheet": "总数据表",
+              "source_cell": "F83",
+              "original_index": 0,
+              "value": "每周1—2天"
+            },
+            {
+              "helper_cell": "A162",
+              "source_sheet": "总数据表",
+              "source_cell": "G83",
+              "original_index": 1,
+              "value": "每周3—4天"
+            },
+            {
+              "helper_cell": "A163",
+              "source_sheet": "总数据表",
+              "source_cell": "H83",
+              "original_index": 2,
+              "value": "每周5—7天"
+            }
+          ],
+          "values": [
+            0.25806451612903225,
+            0.2619047619047619,
+            0.0975609756097561
+          ]
+        }
+      ],
+      "reading_task": "比较评分或推荐结构",
+      "chart_part": "xl/drawings/charts/chart30.xml",
+      "option_labels": [
+        "每周1—2天",
+        "每周3—4天",
+        "每周5—7天"
+      ]
+    }
+  ],
+  "workbook": "integrated-analysis.xlsx"
+}

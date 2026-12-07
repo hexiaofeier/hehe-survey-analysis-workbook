@@ -1,0 +1,2452 @@
+{
+  "results": [
+    {
+      "id": "R0001",
+      "qid": "Q1",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "养宠",
+      "location": "总数据表!C3"
+    },
+    {
+      "id": "R0002",
+      "qid": "Q1",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "养宠",
+      "location": "总数据表!D3"
+    },
+    {
+      "id": "R0003",
+      "qid": "Q1",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "养宠",
+      "location": "总数据表!E3"
+    },
+    {
+      "id": "R0004",
+      "qid": "Q1",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "养宠",
+      "location": "总数据表!F3"
+    },
+    {
+      "id": "R0005",
+      "qid": "Q1",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "养宠",
+      "location": "总数据表!G3"
+    },
+    {
+      "id": "R0006",
+      "qid": "Q1",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "养宠",
+      "location": "总数据表!H3"
+    },
+    {
+      "id": "R0007",
+      "qid": "Q1",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "无宠",
+      "location": "总数据表!C4"
+    },
+    {
+      "id": "R0008",
+      "qid": "Q1",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "无宠",
+      "location": "总数据表!D4"
+    },
+    {
+      "id": "R0009",
+      "qid": "Q1",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "无宠",
+      "location": "总数据表!E4"
+    },
+    {
+      "id": "R0010",
+      "qid": "Q1",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "无宠",
+      "location": "总数据表!F4"
+    },
+    {
+      "id": "R0011",
+      "qid": "Q1",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "无宠",
+      "location": "总数据表!G4"
+    },
+    {
+      "id": "R0012",
+      "qid": "Q1",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "无宠",
+      "location": "总数据表!H4"
+    },
+    {
+      "id": "R0013",
+      "qid": "Q2",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "1—2天",
+      "location": "总数据表!C9"
+    },
+    {
+      "id": "R0014",
+      "qid": "Q2",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "1—2天",
+      "location": "总数据表!D9"
+    },
+    {
+      "id": "R0015",
+      "qid": "Q2",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "1—2天",
+      "location": "总数据表!E9"
+    },
+    {
+      "id": "R0016",
+      "qid": "Q2",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "1—2天",
+      "location": "总数据表!F9"
+    },
+    {
+      "id": "R0017",
+      "qid": "Q2",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "1—2天",
+      "location": "总数据表!G9"
+    },
+    {
+      "id": "R0018",
+      "qid": "Q2",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "1—2天",
+      "location": "总数据表!H9"
+    },
+    {
+      "id": "R0019",
+      "qid": "Q2",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "3—4天",
+      "location": "总数据表!C10"
+    },
+    {
+      "id": "R0020",
+      "qid": "Q2",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "3—4天",
+      "location": "总数据表!D10"
+    },
+    {
+      "id": "R0021",
+      "qid": "Q2",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "3—4天",
+      "location": "总数据表!E10"
+    },
+    {
+      "id": "R0022",
+      "qid": "Q2",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "3—4天",
+      "location": "总数据表!F10"
+    },
+    {
+      "id": "R0023",
+      "qid": "Q2",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "3—4天",
+      "location": "总数据表!G10"
+    },
+    {
+      "id": "R0024",
+      "qid": "Q2",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "3—4天",
+      "location": "总数据表!H10"
+    },
+    {
+      "id": "R0025",
+      "qid": "Q2",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "5—7天",
+      "location": "总数据表!C11"
+    },
+    {
+      "id": "R0026",
+      "qid": "Q2",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "5—7天",
+      "location": "总数据表!D11"
+    },
+    {
+      "id": "R0027",
+      "qid": "Q2",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "5—7天",
+      "location": "总数据表!E11"
+    },
+    {
+      "id": "R0028",
+      "qid": "Q2",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "5—7天",
+      "location": "总数据表!F11"
+    },
+    {
+      "id": "R0029",
+      "qid": "Q2",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "5—7天",
+      "location": "总数据表!G11"
+    },
+    {
+      "id": "R0030",
+      "qid": "Q2",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "5—7天",
+      "location": "总数据表!H11"
+    },
+    {
+      "id": "R0031",
+      "qid": "Q3",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "毛发缠绕",
+      "location": "总数据表!C16"
+    },
+    {
+      "id": "R0032",
+      "qid": "Q3",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "毛发缠绕",
+      "location": "总数据表!D16"
+    },
+    {
+      "id": "R0033",
+      "qid": "Q3",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "毛发缠绕",
+      "location": "总数据表!E16"
+    },
+    {
+      "id": "R0034",
+      "qid": "Q3",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "毛发缠绕",
+      "location": "总数据表!F16"
+    },
+    {
+      "id": "R0035",
+      "qid": "Q3",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "毛发缠绕",
+      "location": "总数据表!G16"
+    },
+    {
+      "id": "R0036",
+      "qid": "Q3",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "毛发缠绕",
+      "location": "总数据表!H16"
+    },
+    {
+      "id": "R0037",
+      "qid": "Q3",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "边角清洁不净",
+      "location": "总数据表!C17"
+    },
+    {
+      "id": "R0038",
+      "qid": "Q3",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "边角清洁不净",
+      "location": "总数据表!D17"
+    },
+    {
+      "id": "R0039",
+      "qid": "Q3",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "边角清洁不净",
+      "location": "总数据表!E17"
+    },
+    {
+      "id": "R0040",
+      "qid": "Q3",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "边角清洁不净",
+      "location": "总数据表!F17"
+    },
+    {
+      "id": "R0041",
+      "qid": "Q3",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "边角清洁不净",
+      "location": "总数据表!G17"
+    },
+    {
+      "id": "R0042",
+      "qid": "Q3",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "边角清洁不净",
+      "location": "总数据表!H17"
+    },
+    {
+      "id": "R0043",
+      "qid": "Q3",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "噪音影响",
+      "location": "总数据表!C18"
+    },
+    {
+      "id": "R0044",
+      "qid": "Q3",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "噪音影响",
+      "location": "总数据表!D18"
+    },
+    {
+      "id": "R0045",
+      "qid": "Q3",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "噪音影响",
+      "location": "总数据表!E18"
+    },
+    {
+      "id": "R0046",
+      "qid": "Q3",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "噪音影响",
+      "location": "总数据表!F18"
+    },
+    {
+      "id": "R0047",
+      "qid": "Q3",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "噪音影响",
+      "location": "总数据表!G18"
+    },
+    {
+      "id": "R0048",
+      "qid": "Q3",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "噪音影响",
+      "location": "总数据表!H18"
+    },
+    {
+      "id": "R0049",
+      "qid": "Q3",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "清洗维护费时",
+      "location": "总数据表!C19"
+    },
+    {
+      "id": "R0050",
+      "qid": "Q3",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "清洗维护费时",
+      "location": "总数据表!D19"
+    },
+    {
+      "id": "R0051",
+      "qid": "Q3",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "清洗维护费时",
+      "location": "总数据表!E19"
+    },
+    {
+      "id": "R0052",
+      "qid": "Q3",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "清洗维护费时",
+      "location": "总数据表!F19"
+    },
+    {
+      "id": "R0053",
+      "qid": "Q3",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "清洗维护费时",
+      "location": "总数据表!G19"
+    },
+    {
+      "id": "R0054",
+      "qid": "Q3",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "清洗维护费时",
+      "location": "总数据表!H19"
+    },
+    {
+      "id": "R0055",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!C25"
+    },
+    {
+      "id": "R0056",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!D25"
+    },
+    {
+      "id": "R0057",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!E25"
+    },
+    {
+      "id": "R0058",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!F25"
+    },
+    {
+      "id": "R0059",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!G25"
+    },
+    {
+      "id": "R0060",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!H25"
+    },
+    {
+      "id": "R0061",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!C26"
+    },
+    {
+      "id": "R0062",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!D26"
+    },
+    {
+      "id": "R0063",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!E26"
+    },
+    {
+      "id": "R0064",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!F26"
+    },
+    {
+      "id": "R0065",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!G26"
+    },
+    {
+      "id": "R0066",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!H26"
+    },
+    {
+      "id": "R0067",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!C27"
+    },
+    {
+      "id": "R0068",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!D27"
+    },
+    {
+      "id": "R0069",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!E27"
+    },
+    {
+      "id": "R0070",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!F27"
+    },
+    {
+      "id": "R0071",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!G27"
+    },
+    {
+      "id": "R0072",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!H27"
+    },
+    {
+      "id": "R0073",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!C28"
+    },
+    {
+      "id": "R0074",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!D28"
+    },
+    {
+      "id": "R0075",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!E28"
+    },
+    {
+      "id": "R0076",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!F28"
+    },
+    {
+      "id": "R0077",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!G28"
+    },
+    {
+      "id": "R0078",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!H28"
+    },
+    {
+      "id": "R0079",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!C29"
+    },
+    {
+      "id": "R0080",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!D29"
+    },
+    {
+      "id": "R0081",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!E29"
+    },
+    {
+      "id": "R0082",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!F29"
+    },
+    {
+      "id": "R0083",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!G29"
+    },
+    {
+      "id": "R0084",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!H29"
+    },
+    {
+      "id": "R0085",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!C30"
+    },
+    {
+      "id": "R0086",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!D30"
+    },
+    {
+      "id": "R0087",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!E30"
+    },
+    {
+      "id": "R0088",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!F30"
+    },
+    {
+      "id": "R0089",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!G30"
+    },
+    {
+      "id": "R0090",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!H30"
+    },
+    {
+      "id": "R0091",
+      "qid": "Q4",
+      "group": "总体",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!C31"
+    },
+    {
+      "id": "R0092",
+      "qid": "Q4",
+      "group": "养宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!D31"
+    },
+    {
+      "id": "R0093",
+      "qid": "Q4",
+      "group": "无宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!E31"
+    },
+    {
+      "id": "R0094",
+      "qid": "Q4",
+      "group": "每周1—2天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!F31"
+    },
+    {
+      "id": "R0095",
+      "qid": "Q4",
+      "group": "每周3—4天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!G31"
+    },
+    {
+      "id": "R0096",
+      "qid": "Q4",
+      "group": "每周5—7天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!H31"
+    },
+    {
+      "id": "R0097",
+      "qid": "Q5",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "联系过",
+      "location": "总数据表!C36"
+    },
+    {
+      "id": "R0098",
+      "qid": "Q5",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "联系过",
+      "location": "总数据表!D36"
+    },
+    {
+      "id": "R0099",
+      "qid": "Q5",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "联系过",
+      "location": "总数据表!E36"
+    },
+    {
+      "id": "R0100",
+      "qid": "Q5",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "联系过",
+      "location": "总数据表!F36"
+    },
+    {
+      "id": "R0101",
+      "qid": "Q5",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "联系过",
+      "location": "总数据表!G36"
+    },
+    {
+      "id": "R0102",
+      "qid": "Q5",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "联系过",
+      "location": "总数据表!H36"
+    },
+    {
+      "id": "R0103",
+      "qid": "Q5",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "没有",
+      "location": "总数据表!C37"
+    },
+    {
+      "id": "R0104",
+      "qid": "Q5",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "没有",
+      "location": "总数据表!D37"
+    },
+    {
+      "id": "R0105",
+      "qid": "Q5",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "没有",
+      "location": "总数据表!E37"
+    },
+    {
+      "id": "R0106",
+      "qid": "Q5",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "没有",
+      "location": "总数据表!F37"
+    },
+    {
+      "id": "R0107",
+      "qid": "Q5",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "没有",
+      "location": "总数据表!G37"
+    },
+    {
+      "id": "R0108",
+      "qid": "Q5",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "没有",
+      "location": "总数据表!H37"
+    },
+    {
+      "id": "R0109",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!C42"
+    },
+    {
+      "id": "R0110",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!D42"
+    },
+    {
+      "id": "R0111",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!E42"
+    },
+    {
+      "id": "R0112",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!F42"
+    },
+    {
+      "id": "R0113",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!G42"
+    },
+    {
+      "id": "R0114",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "非常不满意",
+      "location": "总数据表!H42"
+    },
+    {
+      "id": "R0115",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!C43"
+    },
+    {
+      "id": "R0116",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!D43"
+    },
+    {
+      "id": "R0117",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!E43"
+    },
+    {
+      "id": "R0118",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!F43"
+    },
+    {
+      "id": "R0119",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!G43"
+    },
+    {
+      "id": "R0120",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "比较不满意",
+      "location": "总数据表!H43"
+    },
+    {
+      "id": "R0121",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!C44"
+    },
+    {
+      "id": "R0122",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!D44"
+    },
+    {
+      "id": "R0123",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!E44"
+    },
+    {
+      "id": "R0124",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!F44"
+    },
+    {
+      "id": "R0125",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!G44"
+    },
+    {
+      "id": "R0126",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "一般",
+      "location": "总数据表!H44"
+    },
+    {
+      "id": "R0127",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!C45"
+    },
+    {
+      "id": "R0128",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!D45"
+    },
+    {
+      "id": "R0129",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!E45"
+    },
+    {
+      "id": "R0130",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!F45"
+    },
+    {
+      "id": "R0131",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!G45"
+    },
+    {
+      "id": "R0132",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "比较满意",
+      "location": "总数据表!H45"
+    },
+    {
+      "id": "R0133",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!C46"
+    },
+    {
+      "id": "R0134",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!D46"
+    },
+    {
+      "id": "R0135",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!E46"
+    },
+    {
+      "id": "R0136",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!F46"
+    },
+    {
+      "id": "R0137",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!G46"
+    },
+    {
+      "id": "R0138",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "非常满意",
+      "location": "总数据表!H46"
+    },
+    {
+      "id": "R0139",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!C47"
+    },
+    {
+      "id": "R0140",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!D47"
+    },
+    {
+      "id": "R0141",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!E47"
+    },
+    {
+      "id": "R0142",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!F47"
+    },
+    {
+      "id": "R0143",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!G47"
+    },
+    {
+      "id": "R0144",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!H47"
+    },
+    {
+      "id": "R0145",
+      "qid": "Q6",
+      "group": "总体",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!C48"
+    },
+    {
+      "id": "R0146",
+      "qid": "Q6",
+      "group": "养宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!D48"
+    },
+    {
+      "id": "R0147",
+      "qid": "Q6",
+      "group": "无宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!E48"
+    },
+    {
+      "id": "R0148",
+      "qid": "Q6",
+      "group": "每周1—2天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!F48"
+    },
+    {
+      "id": "R0149",
+      "qid": "Q6",
+      "group": "每周3—4天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!G48"
+    },
+    {
+      "id": "R0150",
+      "qid": "Q6",
+      "group": "每周5—7天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!H48"
+    },
+    {
+      "id": "R0151",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "0分",
+      "location": "总数据表!C53"
+    },
+    {
+      "id": "R0152",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "0分",
+      "location": "总数据表!D53"
+    },
+    {
+      "id": "R0153",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "0分",
+      "location": "总数据表!E53"
+    },
+    {
+      "id": "R0154",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "0分",
+      "location": "总数据表!F53"
+    },
+    {
+      "id": "R0155",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "0分",
+      "location": "总数据表!G53"
+    },
+    {
+      "id": "R0156",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "0分",
+      "location": "总数据表!H53"
+    },
+    {
+      "id": "R0157",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!C54"
+    },
+    {
+      "id": "R0158",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!D54"
+    },
+    {
+      "id": "R0159",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!E54"
+    },
+    {
+      "id": "R0160",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!F54"
+    },
+    {
+      "id": "R0161",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!G54"
+    },
+    {
+      "id": "R0162",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!H54"
+    },
+    {
+      "id": "R0163",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!C55"
+    },
+    {
+      "id": "R0164",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!D55"
+    },
+    {
+      "id": "R0165",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!E55"
+    },
+    {
+      "id": "R0166",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!F55"
+    },
+    {
+      "id": "R0167",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!G55"
+    },
+    {
+      "id": "R0168",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!H55"
+    },
+    {
+      "id": "R0169",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!C56"
+    },
+    {
+      "id": "R0170",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!D56"
+    },
+    {
+      "id": "R0171",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!E56"
+    },
+    {
+      "id": "R0172",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!F56"
+    },
+    {
+      "id": "R0173",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!G56"
+    },
+    {
+      "id": "R0174",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!H56"
+    },
+    {
+      "id": "R0175",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!C57"
+    },
+    {
+      "id": "R0176",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!D57"
+    },
+    {
+      "id": "R0177",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!E57"
+    },
+    {
+      "id": "R0178",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!F57"
+    },
+    {
+      "id": "R0179",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!G57"
+    },
+    {
+      "id": "R0180",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!H57"
+    },
+    {
+      "id": "R0181",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!C58"
+    },
+    {
+      "id": "R0182",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!D58"
+    },
+    {
+      "id": "R0183",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!E58"
+    },
+    {
+      "id": "R0184",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!F58"
+    },
+    {
+      "id": "R0185",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!G58"
+    },
+    {
+      "id": "R0186",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!H58"
+    },
+    {
+      "id": "R0187",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "6分",
+      "location": "总数据表!C59"
+    },
+    {
+      "id": "R0188",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "6分",
+      "location": "总数据表!D59"
+    },
+    {
+      "id": "R0189",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "6分",
+      "location": "总数据表!E59"
+    },
+    {
+      "id": "R0190",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "6分",
+      "location": "总数据表!F59"
+    },
+    {
+      "id": "R0191",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "6分",
+      "location": "总数据表!G59"
+    },
+    {
+      "id": "R0192",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "6分",
+      "location": "总数据表!H59"
+    },
+    {
+      "id": "R0193",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "7分",
+      "location": "总数据表!C60"
+    },
+    {
+      "id": "R0194",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "7分",
+      "location": "总数据表!D60"
+    },
+    {
+      "id": "R0195",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "7分",
+      "location": "总数据表!E60"
+    },
+    {
+      "id": "R0196",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "7分",
+      "location": "总数据表!F60"
+    },
+    {
+      "id": "R0197",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "7分",
+      "location": "总数据表!G60"
+    },
+    {
+      "id": "R0198",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "7分",
+      "location": "总数据表!H60"
+    },
+    {
+      "id": "R0199",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "8分",
+      "location": "总数据表!C61"
+    },
+    {
+      "id": "R0200",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "8分",
+      "location": "总数据表!D61"
+    },
+    {
+      "id": "R0201",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "8分",
+      "location": "总数据表!E61"
+    },
+    {
+      "id": "R0202",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "8分",
+      "location": "总数据表!F61"
+    },
+    {
+      "id": "R0203",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "8分",
+      "location": "总数据表!G61"
+    },
+    {
+      "id": "R0204",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "8分",
+      "location": "总数据表!H61"
+    },
+    {
+      "id": "R0205",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "9分",
+      "location": "总数据表!C62"
+    },
+    {
+      "id": "R0206",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "9分",
+      "location": "总数据表!D62"
+    },
+    {
+      "id": "R0207",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "9分",
+      "location": "总数据表!E62"
+    },
+    {
+      "id": "R0208",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "9分",
+      "location": "总数据表!F62"
+    },
+    {
+      "id": "R0209",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "9分",
+      "location": "总数据表!G62"
+    },
+    {
+      "id": "R0210",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "9分",
+      "location": "总数据表!H62"
+    },
+    {
+      "id": "R0211",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "10分",
+      "location": "总数据表!C63"
+    },
+    {
+      "id": "R0212",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "10分",
+      "location": "总数据表!D63"
+    },
+    {
+      "id": "R0213",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "10分",
+      "location": "总数据表!E63"
+    },
+    {
+      "id": "R0214",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "10分",
+      "location": "总数据表!F63"
+    },
+    {
+      "id": "R0215",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "10分",
+      "location": "总数据表!G63"
+    },
+    {
+      "id": "R0216",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "10分",
+      "location": "总数据表!H63"
+    },
+    {
+      "id": "R0217",
+      "qid": "Q7",
+      "group": "总体",
+      "metric": "nps",
+      "option": "NPS",
+      "location": "总数据表!C64"
+    },
+    {
+      "id": "R0218",
+      "qid": "Q7",
+      "group": "养宠家庭",
+      "metric": "nps",
+      "option": "NPS",
+      "location": "总数据表!D64"
+    },
+    {
+      "id": "R0219",
+      "qid": "Q7",
+      "group": "无宠家庭",
+      "metric": "nps",
+      "option": "NPS",
+      "location": "总数据表!E64"
+    },
+    {
+      "id": "R0220",
+      "qid": "Q7",
+      "group": "每周1—2天",
+      "metric": "nps",
+      "option": "NPS",
+      "location": "总数据表!F64"
+    },
+    {
+      "id": "R0221",
+      "qid": "Q7",
+      "group": "每周3—4天",
+      "metric": "nps",
+      "option": "NPS",
+      "location": "总数据表!G64"
+    },
+    {
+      "id": "R0222",
+      "qid": "Q7",
+      "group": "每周5—7天",
+      "metric": "nps",
+      "option": "NPS",
+      "location": "总数据表!H64"
+    },
+    {
+      "id": "R0223",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!C73"
+    },
+    {
+      "id": "R0224",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!D73"
+    },
+    {
+      "id": "R0225",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!E73"
+    },
+    {
+      "id": "R0226",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!F73"
+    },
+    {
+      "id": "R0227",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!G73"
+    },
+    {
+      "id": "R0228",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!H73"
+    },
+    {
+      "id": "R0229",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!C74"
+    },
+    {
+      "id": "R0230",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!D74"
+    },
+    {
+      "id": "R0231",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!E74"
+    },
+    {
+      "id": "R0232",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!F74"
+    },
+    {
+      "id": "R0233",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!G74"
+    },
+    {
+      "id": "R0234",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!H74"
+    },
+    {
+      "id": "R0235",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!C75"
+    },
+    {
+      "id": "R0236",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!D75"
+    },
+    {
+      "id": "R0237",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!E75"
+    },
+    {
+      "id": "R0238",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!F75"
+    },
+    {
+      "id": "R0239",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!G75"
+    },
+    {
+      "id": "R0240",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!H75"
+    },
+    {
+      "id": "R0241",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!C76"
+    },
+    {
+      "id": "R0242",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!D76"
+    },
+    {
+      "id": "R0243",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!E76"
+    },
+    {
+      "id": "R0244",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!F76"
+    },
+    {
+      "id": "R0245",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!G76"
+    },
+    {
+      "id": "R0246",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!H76"
+    },
+    {
+      "id": "R0247",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!C77"
+    },
+    {
+      "id": "R0248",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!D77"
+    },
+    {
+      "id": "R0249",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!E77"
+    },
+    {
+      "id": "R0250",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!F77"
+    },
+    {
+      "id": "R0251",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!G77"
+    },
+    {
+      "id": "R0252",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!H77"
+    },
+    {
+      "id": "R0253",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!C78"
+    },
+    {
+      "id": "R0254",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!D78"
+    },
+    {
+      "id": "R0255",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!E78"
+    },
+    {
+      "id": "R0256",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!F78"
+    },
+    {
+      "id": "R0257",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!G78"
+    },
+    {
+      "id": "R0258",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!H78"
+    },
+    {
+      "id": "R0259",
+      "qid": "Q8",
+      "group": "总体",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!C79"
+    },
+    {
+      "id": "R0260",
+      "qid": "Q8",
+      "group": "养宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!D79"
+    },
+    {
+      "id": "R0261",
+      "qid": "Q8",
+      "group": "无宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!E79"
+    },
+    {
+      "id": "R0262",
+      "qid": "Q8",
+      "group": "每周1—2天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!F79"
+    },
+    {
+      "id": "R0263",
+      "qid": "Q8",
+      "group": "每周3—4天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!G79"
+    },
+    {
+      "id": "R0264",
+      "qid": "Q8",
+      "group": "每周5—7天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!H79"
+    },
+    {
+      "id": "R0265",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!C84"
+    },
+    {
+      "id": "R0266",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!D84"
+    },
+    {
+      "id": "R0267",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!E84"
+    },
+    {
+      "id": "R0268",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!F84"
+    },
+    {
+      "id": "R0269",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!G84"
+    },
+    {
+      "id": "R0270",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "1分",
+      "location": "总数据表!H84"
+    },
+    {
+      "id": "R0271",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!C85"
+    },
+    {
+      "id": "R0272",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!D85"
+    },
+    {
+      "id": "R0273",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!E85"
+    },
+    {
+      "id": "R0274",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!F85"
+    },
+    {
+      "id": "R0275",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!G85"
+    },
+    {
+      "id": "R0276",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "2分",
+      "location": "总数据表!H85"
+    },
+    {
+      "id": "R0277",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!C86"
+    },
+    {
+      "id": "R0278",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!D86"
+    },
+    {
+      "id": "R0279",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!E86"
+    },
+    {
+      "id": "R0280",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!F86"
+    },
+    {
+      "id": "R0281",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!G86"
+    },
+    {
+      "id": "R0282",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "3分",
+      "location": "总数据表!H86"
+    },
+    {
+      "id": "R0283",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!C87"
+    },
+    {
+      "id": "R0284",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!D87"
+    },
+    {
+      "id": "R0285",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!E87"
+    },
+    {
+      "id": "R0286",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!F87"
+    },
+    {
+      "id": "R0287",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!G87"
+    },
+    {
+      "id": "R0288",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "4分",
+      "location": "总数据表!H87"
+    },
+    {
+      "id": "R0289",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!C88"
+    },
+    {
+      "id": "R0290",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!D88"
+    },
+    {
+      "id": "R0291",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!E88"
+    },
+    {
+      "id": "R0292",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!F88"
+    },
+    {
+      "id": "R0293",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!G88"
+    },
+    {
+      "id": "R0294",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "proportion",
+      "option": "5分",
+      "location": "总数据表!H88"
+    },
+    {
+      "id": "R0295",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!C89"
+    },
+    {
+      "id": "R0296",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!D89"
+    },
+    {
+      "id": "R0297",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!E89"
+    },
+    {
+      "id": "R0298",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!F89"
+    },
+    {
+      "id": "R0299",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!G89"
+    },
+    {
+      "id": "R0300",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "top2",
+      "option": "TOP2",
+      "location": "总数据表!H89"
+    },
+    {
+      "id": "R0301",
+      "qid": "Q9",
+      "group": "总体",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!C90"
+    },
+    {
+      "id": "R0302",
+      "qid": "Q9",
+      "group": "养宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!D90"
+    },
+    {
+      "id": "R0303",
+      "qid": "Q9",
+      "group": "无宠家庭",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!E90"
+    },
+    {
+      "id": "R0304",
+      "qid": "Q9",
+      "group": "每周1—2天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!F90"
+    },
+    {
+      "id": "R0305",
+      "qid": "Q9",
+      "group": "每周3—4天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!G90"
+    },
+    {
+      "id": "R0306",
+      "qid": "Q9",
+      "group": "每周5—7天",
+      "metric": "mean",
+      "option": "均值",
+      "location": "总数据表!H90"
+    }
+  ]
+}

@@ -1,4 +1,0 @@
-interface:
-  display_name: "问卷数据处理与统计分析"
-  short_description: "按任务清洗验收样本、统计问卷结果，交付可复核的数据与Excel工作簿"
-  default_prompt: "使用 $hehe-survey-analysis-workbook 按本次需要只清洗、只统计或清洗后统计；全量保留并标记正常与异常记录，提供异常说明，由用户决定纳入范围后接续统计。"

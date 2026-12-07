@@ -1,0 +1,4 @@
+interface:
+  display_name: "用户定量研究Skill"
+  short_description: "样本检查、统计大表、分维图表库和研究文本四环节贯通，也可独立使用"
+  default_prompt: "使用 $hehe-user-quantitative-research 完成问卷样本检查、重要维度统计、可编辑图表库与研究分析文本；保留全部记录，沿用用户纳入决定，也可只执行指定环节。"
