@@ -1,295 +1,281 @@
+<div align="center">
+
 # 盒盒用户定量研究Skill
 
-> 从一份回收问卷，到看得懂的人群差异、可编辑的图表和完整研究报告。
+### 从一份回收问卷，到人群差异、可编辑图表和完整研究报告
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-244C66.svg)](LICENSE)
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-8FA27E.svg)](https://agentskills.io/)
-[![Release](https://img.shields.io/badge/release-2026.12.07--v1-B73F42.svg)](release-manifest.json)
-[![Standalone](https://img.shields.io/badge/install-standalone-244C66.svg)](#quick-start)
-[![Inputs](https://img.shields.io/badge/输入-Excel%20%7C%20CSV%20%7C%20SAV-244C66.svg)](#inputs)
-[![Outputs](https://img.shields.io/badge/交付-综合Excel%20%2B%20MD%20%2B%20HTML-8FA27E.svg)](#delivery)
+**样本检查 → 统计分析 → 图表库 → 研究报告**
 
-**`hehe-user-quantitative-research` 是盒子原创的独立用户研究Skill。** 它检查问卷样本，确定值得比较的人群维度，计算总体与交叉结果，再把统计表、可编辑图表和研究解读组织成可以继续使用的成果。
+[![Release](https://img.shields.io/badge/新版-2026.12.07--v1-B73F42?style=for-the-badge)](https://github.com/hexiaofeier/hehe-survey-analysis-workbook/releases/tag/v2026.12.07-v1)
+[![License: MIT](https://img.shields.io/badge/License-MIT-244C66?style=for-the-badge)](LICENSE)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-compatible-8FA27E?style=for-the-badge)](https://agentskills.io/)
 
-适合需求调查、产品体验、满意度、品牌选择、服务改进与购买研究。可以从Excel、CSV或SAV开始，也可以接着已有统计结果制作图表，或根据已确认的数据撰写分析报告。
+**[📦 下载新版](https://github.com/hexiaofeier/hehe-survey-analysis-workbook/releases/download/v2026.12.07-v1/hehe-user-quantitative-research-v2026.12.07-v1.zip) · [✨ 查看本次更新](#what-is-new) · [📊 看实际交付](#showcase) · [🚀 安装与使用](#quick-start)**
 
-![盒盒用户定量研究：样本检查、统计分析、可编辑图表与研究报告](docs/images/survey-analysis-cover.svg)
+</div>
 
-<p align="center">
-  <a href="https://github.com/hexiaofeier/hehe-survey-analysis-workbook/releases/download/v2026.12.07-v1/hehe-user-quantitative-research-v2026.12.07-v1.zip"><strong>📦 下载新版Skill</strong></a>
-  &nbsp; · &nbsp;
-  <a href="#what-is-new"><strong>✨ 本次大更新</strong></a>
-  &nbsp; · &nbsp;
-  <a href="#examples"><strong>📊 打开公开示例</strong></a>
-  &nbsp; · &nbsp;
-  <a href="#quick-start"><strong>🚀 安装与使用</strong></a>
-</p>
+![盒盒用户定量研究：样本检查、统计分析、原生可编辑图表与研究报告](docs/images/survey-analysis-cover.svg)
+
+**`hehe-user-quantitative-research` 是盒子原创的独立用户研究Skill。** 它把问卷分析的方法、计算口径、制图规则和交付要求交给Agent，帮助研究人员从Excel、CSV或SAV中整理样本质量、分析整体情况、比较重要人群，再形成可以查数据、改图表、继续研究的成果。
+
+适用于需求调查、产品体验、满意度、品牌选择、服务改进与购买研究。已有统计结果可以直接接着制图；已有确认数据，也可以只撰写研究报告。
+
+> **本次安装名称：`hehe-user-quantitative-research`**<br>
+> 原仓库地址保持不变。旧版用户的迁移方式见[安装说明](#quick-start)。
+
+---
 
 <a id="what-is-new"></a>
 
-## ✨ 2026.12.07｜从统计分析，升级为完整的用户定量研究
+## ✨ 2026.12.07大更新｜让样本、统计、图表和报告接得上
 
-**这次将样本检查、统计分析、图表库和研究文本串在一起；统计明细与图表默认合成一份综合Excel。**
+这次将原来的统计分析与图表制作整合为四个连续环节。统计明细和原生图表默认放进**同一份综合Excel**，研究报告引用其中的具体题目与图表位置；各环节仍可单独使用。
 
-此前分开的统计与图表制作，沿用同一份样本范围、分组定义和计算结果。研究中发现值得追查的问题，先补算，再同步图表和报告。
-
-| 这次更新 | 打开成果后可以看到什么 |
+| 主要升级 | 对研究工作有什么帮助 |
 |---|---|
-| **四个环节连贯完成** | 全量质量标记 → 总体与重要人群分析 → 可编辑图表 → 完整研究解读；已有成果可以直接接续 |
-| **统计与图表放进同一Excel** | 前面读方案、结论与总数据表，后面看总体和各维度图表；导航直接跳到实际位置 |
-| **先判断表达任务，再选图** | 高低比较、构成、等级评价、时间变化、二维关系分别选图；已有专题按对应方法呈现 |
-| **分维比较有明确规则** | 普通单选把同一维度各组放在一张图里；多选每组一张完整图，保持共同刻度与固定组色 |
-| **表格更紧凑、图表更清楚** | 常规选项每项一行占比，题底保留样本量；数据表集中排列，图表按维度独立成页签 |
-| **报告能追溯到数据与图表** | Markdown和侧栏HTML展开主要发现、差异、解释与建议，并提供Excel与具体位置 |
-| **交付后仍可检查和修改** | 原生Excel图表、数据引用、改值与改标签联动，配套刷新与核对工具 |
+| **🧭 先确定值得比较的人群** | 结合研究目的选择重要维度，贯穿适用的画像、行为、需求和评价题，比较差异并继续追查相关经历 |
+| **📚 一份Excel贯通结论、数据与图表** | 打开先看导航、分析方案和研究结论，再查总数据表；总体和各维度图表分sheet浏览，引用同一份统计结果 |
+| **🎨 根据问题选图，保留原生编辑能力** | 单选各组同图、多选各组独立降序、有序题保序；构成、评分、趋势和专项结果采用相应图式，保持分组颜色与刻度清楚 |
+| **📝 把统计结果写成研究解读** | 从总体发现、人群差异和进一步追查，展开解释与建议；交付Markdown及带侧栏目录的HTML，判断能定位到数据依据 |
 
-### 一个综合Excel，先看结论，再查数据和图
+样本检查、原有统计方法、各环节独立运行，以及可选写作和呈现能力，一并保留。
 
-| 总表与导航 | 原生可编辑图表 |
+<a id="showcase"></a>
+
+## 🖼️ 交付效果，直接看实物
+
+以下展示来自仓库随附的**扫地机器人教学合成示例**。输入、综合Excel和报告均可下载，方便对照阅读与复算。
+
+| 合成答卷 | 研究题目 | 人群比较维度 | 原生可编辑图表 |
+|:---:|:---:|:---:|:---:|
+| **120条** | **9题** | **养宠情况、使用频率** | **30张** |
+
+### ① 总数据表：总体与各组结果放在一起查
+
+按问卷模块和原题序集中排列。蓝色大标题划分模块，砖红表头标识题目，浅灰行标出总计和样本量；常规选项每项一行占比，保留适用的评分指标。
+
+![综合Excel总数据表：蓝色模块、砖红题头、浅灰汇总，以及总体和人群结果](docs/images/integrated-workbook.png)
+
+**[下载这份综合Excel](examples/integrated-workbook/integrated-analysis.xlsx)** · [查看分组和统计口径](examples/integrated-workbook/README.md)
+
+### ② 普通单选图表：不同人群的完整分布同图比较
+
+下面这道普通单选题，把养宠家庭与无宠家庭放进一张图，用蓝、红两色区分。两组保留相同的选项顺序和刻度，可以直接比较各自的使用频率。
+
+![普通单选的人群比较：养宠家庭与无宠家庭在同一张原生图中展示](docs/images/integrated-chart.png)
+
+多选题则为每组分别制作完整图，按本组选择比例降序，沿用固定组色和共同刻度。图表中的分类、数值及相应数据引用都保留在工作簿内。
+
+### ③ HTML研究报告：带着问题读发现，再回表查依据
+
+报告按研究问题组织发现、比较、解释与建议，左侧目录用于章节跳转，正文提供Excel和图表位置。例如，本模拟样本中，养宠家庭与无宠家庭报告毛发缠绕的比例分别为71.9%和24.6%，两组本题有效人数均为57人；报告据此展开产品清洁与维护需求的讨论。
+
+![带侧栏目录的HTML研究报告：主要发现、人群差异、解释与附件](docs/images/integrated-html.png)
+
+**[下载HTML阅读版](examples/integrated-workbook/analysis-report.html)** · [查看Markdown正文](examples/integrated-workbook/analysis-report.md)<br>
+HTML下载后用浏览器打开；Excel与报告保留原目录关系，即可继续查阅相对链接。
+
+---
+
+## 🧠 四个环节，各自完成明确的研究工作
+
+### 01 · 样本检查，由用户决定哪些记录纳入分析
+
+保留全部原记录和字段值，追加“明确无效／证据不足／合格”判断、异常说明、证据、Agent建议和独立的用户纳入决定。已确认的处理方案直接沿用；需要评估疑点记录的影响时，可以对关键指标做不同纳入范围的对照。
+
+### 02 · 统计分析，先看整体，再沿重要维度研究差异
+
+先根据研究目的、题意与实际字段确定主要维度，再计算逐题总体和组内结果。比如宠物用品研究比较猫狗主人，充电体验研究比较住宅补电条件，学习体验研究比较学习阶段和技能基础。
+
+主要维度贯穿可以比较的画像、行为、需求和评价题，专题维度用于具体问题。遇到值得解释的差异，可以利用已有字段继续分层、比较多项行为组合，或核对同一人前后的变化。相近变量先辨清含义，再选择分析方法。
+
+### 03 · 图表库，根据比较任务决定图型与组织方式
+
+批量制作前先确定选图理由、数据条件、颜色含义和排序方式，检查代表图后再展开。常用规则包括：
+
+| 比较任务 | 图表规则 |
 |---|---|
-| ![新版综合Excel：导航、分析方案、研究结论与总数据表](docs/images/integrated-workbook.png) | ![新版图表：按重要维度比较，并保持清楚的分组与口径](docs/images/integrated-chart.png) |
+| **总体高低比较** | 单系列柱图或条图统一使用深蓝 |
+| **普通单选的人群比较** | 同一维度各组放在一张分组柱／条图中，颜色区分人群 |
+| **无序多选的人群比较** | 每组一张完整图，图内统一组色，各组分别降序，保持共同刻度 |
+| **时间、金额、年龄、年级及评分** | 保留原问卷的逻辑顺序；评分按分布、均值或已确认指标选图 |
+| **构成、趋势与关系** | 根据数据选择环形、堆积、折线、散点、热力表等表达 |
+| **Kano、NPS等专题** | 按研究方法识别结果，采用相应的系数、结构或其他专题图 |
 
-![与综合Excel配套的侧栏HTML研究报告](docs/images/integrated-html.png)
+图表直接或经辅助公式引用同一份确认结果，使用者可以在Excel中继续编辑，也可将原生图表复制到PPT。更改数据后的重算与图表刷新方式随交付说明提供。
 
-以上均来自随仓库提供的**合成扫地机器人示例**，用于展示交付结构。可直接下载[综合Excel](examples/integrated-workbook/integrated-analysis.xlsx)，或查看[示例说明](examples/integrated-workbook/README.md)。
+### 04 · 研究报告，解释差异及其业务含义
 
-## 不止看整体，还要看不同人群的行为和需求
+按研究问题组织总体发现、重要人群差异、进一步追查和建议，写清数字说明了什么、解释依据在哪里，以及对产品、服务或后续研究有什么用。完整分析默认交付同内容的**Markdown与带左侧目录的下拉式HTML**。
 
-以扫地机器人调查为例，整体满意度之外，养宠与无宠家庭、不同使用频率的人，可能遇到不同问题。Skill会先结合研究目标和题意确定分组，再把这些维度贯穿可以比较的画像、行为、需求与评价题。
-
-| 分析动作 | 要解决的实际问题 |
-|---|---|
-| **确定重要维度** | 哪些使用条件、行为阶段或购买条件，值得作为人群差异的解释线索 |
-| **计算总体与分组结果** | 每道题的整体情况，以及不同人群在各自有效回答中的选择比例 |
-| **继续追查重要差异** | 差异集中在哪类经历、具体项目或共同条件中，现有字段还能回答什么 |
-| **形成研究判断** | 说明差多少、可能与什么有关，以及对产品、服务或后续研究有什么用 |
-
-主要维度贯穿适用题目；专题维度用于局部问题。相近变量会先辨清题意，例如“当前学习阶段”与“入门技能基础”、“目前使用”与“未来偏好”，再决定怎样比较。
-
-## 四个环节，可连起来做，也可单独使用
-
-### 01 · 样本检查：记录保留，依据写清，纳入由用户决定
-
-保留全部原始记录和字段值，追加“明确无效／证据不足／合格”判断、正常或异常标记、依据、Agent建议和独立的用户纳入决定。质量标签用于审阅，实际统计沿用用户确认的范围。
-
-如果此前已经确定全量纳入或其他处理方案，直接承接。需要比较异常记录的影响时，可以对关键指标做不同纳入选择的对照。
-
-### 02 · 统计分析：一张总数据表，保留完整总体与分维结果
-
-按原问卷模块和题号排列，明确每题的有效回答人数、分组和百分比方向。常规选项每项一行占比，题底保留样本量；均值、TOP2、权重及已确认专题指标按题目需要保留。
-
-总表采用**深蓝模块标题、砖红题表头、白色正文、浅灰汇总行**。计算用人数与图表辅助引用放在普通隐藏区域，结果索引另存过程文件。
-
-### 03 · 图表库：按重要维度分sheet，图型与比较任务对应
-
-制作前先记录选图理由、数据条件、颜色含义和排序方式，检查代表图后再展开。图表引用同一份确认结果，可在Excel中编辑，也可复制到PPT中继续使用。
-
-| 结果与比较任务 | 图表组织方式 |
-|---|---|
-| **总体单系列高低比较** | 条形或柱形图统一使用深蓝，颜色不逐选项变化 |
-| **普通单选的人群比较** | 同一维度各组放在一张分组柱／条图里，颜色区分人群 |
-| **多选的人群比较** | 每组一张完整图，图内统一使用该组颜色；无序多选分别按本组结果降序 |
-| **时间、金额、年龄、等级与评分** | 保留原有逻辑顺序；量表可用结构图，或比较确认的均值、TOP2 |
-| **构成、趋势、关系与专题** | 按数据选择环形、堆积、折线、散点、热力表等；Kano、NPS等沿用对应方法 |
-
-同一维度跨题沿用固定组色。各人群保留完整分布与共同刻度；没有时间或连续数据时，不为增加样式而制作趋势图或散点图。
-
-### 04 · 研究文本：把数字展开成有逻辑的发现与建议
-
-按研究问题组织总体发现、重要人群差异、进一步追查、解释和建议。核心判断对应统计表与图表位置，保留必要对象、条件和因果说明。
-
-完整分析默认交付内容一致的Markdown与**带左侧目录的下拉式HTML**。已有写作或呈现Skill时，可以继续润色或制作其他阅读形式；独立安装也能完成基础HTML报告。
-
-<a id="delivery"></a>
-
-## 📚 默认交付：一份综合Excel，加上可追溯的研究报告
-
-| 交付物 | 形式 | 用途 |
-|---|---|---|
-| **全量标记样本表** | 可编辑`.xlsx` | 查看全部记录、质量判断、异常依据、纳入建议及用户决定；保留输入字典与标签 |
-| **综合分析与图表** | 一份`.xlsx` | 阅读方案和结论，查完整总表，再按总体和重要维度浏览原生图表 |
-| **研究分析文本** | 同内容`.md`＋`.html` | 连贯阅读发现、差异、解释与建议，通过链接查统计与图表 |
-| **实际使用脚本与运行说明** | `.py`或实际使用的`.R`，另附`.md` | 记录输入、口径、依赖、运行方法，以及更新数据后如何重算和同步成果 |
-
-完整综合Excel的默认阅读顺序：
-
-```text
-阅读与导航       ← 打开工作簿后的第一张表
-分析方案         ← 第2张：研究问题、重要维度与计算口径
-数据分析结论     ← 总体发现、人群差异与明细链接
-总数据表         ← 红色页签：按原模块集中保留完整统计
-总体图表         ← 总体结果的图表
-按〈维度甲〉比较  ← 一个重要维度一张图表sheet
-按〈维度乙〉比较
-专题、字典等     ← 按实际研究需要保留
-```
-
-只检查、只统计、只制图或局部查题，按本次任务交付；用户明确要求时，也可将统计与图表分成两个文件。
-
-<a id="inputs"></a>
-
-## 准备材料，也可以从现有成果接着做
-
-| 材料 | 用途 |
-|---|---|
-| **Excel、CSV或SAV回收文件** | 读取原始答案；说明一行代表一名受访者、一份答卷或一次任务 |
-| **最终问卷、字段字典或平台元数据** | 确认题型、编码、选项顺序、显示逻辑与变量含义 |
-| **研究目的及已有要求** | 确定要支持的判断、重要比较与重点模块 |
-| **质量记录与纳入决定（如有）** | 承接已经确认的样本范围 |
-| **权重、配额及抽样说明（如有）** | 确定加权方法、样本结构与结果解释范围 |
-
-SAV读取时保留变量标签和值标签。只做图表可以直接接收已确认统计结果，无需重新提供原始样本；只写研究文本时，也不以制图为前置。
-
-### 与问卷设计、专业写作和报告呈现配合
-
-| 可选配合 | 如何接续 |
-|---|---|
-| [盒盒问卷设计Skill](https://github.com/hexiaofeier/hehe-survey-question-design) | 设计阶段提前关联研究问题、变量、题目与交叉分析用途；回收后按最终问卷与实际字段分析 |
-| [hehe-report-writing](https://github.com/hexiaofeier/hehe-report-writing) | 已安装时默认对完整文本做专业编辑，保留分析内容、条件与附件位置 |
-| [hehe-report-presentation](https://github.com/hexiaofeier/hehe-report-presentation) | 已安装时主动提供下拉HTML、16:9、9:16、A4翻页HTML及相应PDF、可编辑PPT等选择；默认仍为下拉HTML |
-
-这些Skill均为可选。没有安装时，本Skill自行核对文字，并使用随包模板制作基础下拉HTML；研究分析可以独立完成。
-
-## 分析方法：从基础结果出发，按问题深入
+<details>
+<summary><strong>展开查看：统计方法与进一步分析范围</strong></summary>
 
 | 分析类型 | 常见内容 |
 |---|---|
-| **逐题基础统计** | 单选、多选、矩阵、量表分布、TOP2、均值、排序、已编码开放题频次 |
-| **重要人群比较** | 组内百分比、共同条件下比较、独立或配对分析、适用的差值与检验 |
-| **样本与权重** | 逐题有效人数、质量影响对照、加权比例与均值、实际人数和权重和 |
-| **状态与选择专题** | 同人分类对照、NPS、漏斗、品牌与留存、合并题目及纵向比较 |
-| **进一步研究** | 根据设计与数据条件选择量表合成、驱动因素、人群细分、价格与取舍等方法 |
+| 逐题基础统计 | 单选、多选、矩阵、量表分布、TOP2、均值、排序、已编码开放题频次 |
+| 重要人群比较 | 组内百分比、共同条件下比较、独立或配对分析、适用的差值与检验 |
+| 样本与权重 | 逐题有效人数、质量影响对照、加权比例与均值、实际人数和权重和 |
+| 状态与选择专题 | 同人分类对照、NPS、漏斗、品牌与留存、合并题目及纵向比较 |
+| 进一步研究 | 根据设计与数据条件选择量表合成、驱动因素、人群细分、价格与取舍等方法 |
 
-随包基础脚本处理单选、多选、量表及指定交叉组；其他题型与专题按照方法参考编写项目脚本。方法说明见[统计口径与方法选择](skills/hehe-user-quantitative-research/references/statistical-methods.md)及[专项分析计算参考](skills/hehe-user-quantitative-research/references/special-analysis-methods.md)。
+随包基础脚本处理单选、多选、量表及指定交叉组；其他题型和专题按方法参考编写项目脚本。详见[统计口径与方法选择](skills/hehe-user-quantitative-research/references/statistical-methods.md)、[专项分析计算参考](skills/hehe-user-quantitative-research/references/special-analysis-methods.md)。
+
+</details>
+
+<a id="delivery"></a>
+
+## 📦 默认交付，一份综合Excel和配套研究报告
+
+| 交付物 | 文件形式 | 打开后能做什么 |
+|---|---|---|
+| **全量标记样本表与异常说明** | 可编辑`.xlsx`及相应说明 | 审阅全部记录、质量判断与异常依据，确认纳入范围；保留输入字典和标签 |
+| **综合分析与图表工作簿** | 一份`.xlsx` | 看方案和结论，查完整统计，按总体和重要维度浏览、修改原生图表 |
+| **研究分析报告** | 同内容`.md`＋`.html` | 连贯阅读发现、解释和建议，并定位到统计表与图表 |
+| **实际使用脚本与运行说明** | `.py`或实际使用的`.R`，另附`.md` | 查看输入、计算口径、依赖与运行方法，更新数据后重算相关成果 |
+
+综合Excel的默认阅读顺序：
+
+```text
+阅读与导航        打开后的首页，按入口跳转
+  ↓
+分析方案          研究问题、重要维度和计算口径
+  ↓
+数据分析结论      总体发现、人群差异及明细位置
+  ↓
+总数据表          红色页签，完整保留总体与分维统计
+  ↓
+总体图表          总体结果的原生图表
+按〈维度甲〉比较  每个重要维度一张图表sheet
+按〈维度乙〉比较
+专题、字典等      根据实际研究需要保留
+```
+
+计算用人数和图表辅助数据普通隐藏，可取消隐藏查看；结果索引保留在过程文件。只统计、只制图或局部查题时按本次范围交付；用户明确要求时，可以将统计与图表分成两个文件。
+
+<a id="inputs"></a>
+
+## 🧩 从现有材料开始，也能接着已有成果做
+
+| 手头的材料 | 可以从哪里开始 |
+|---|---|
+| **Excel、CSV或SAV样本＋最终问卷** | 检查样本，再做统计、图表和研究报告 |
+| **已确认样本范围与分析方案** | 沿用决定，直接进入统计分析 |
+| **已确认的统计表** | 读取分组和逐题口径，直接制作图表库 |
+| **已有统计、图表或研究结论** | 根据已确认结果独立撰写研究报告 |
+
+同时提供研究目的、字段字典及已有要求，便于确定分析重点。SAV读取时保留变量标签和值标签；权重、配额和抽样信息按项目实际提供。
+
+### 与其他盒盒Skill配合，按安装情况接续
+
+| 可选Skill | 配合方式 |
+|---|---|
+| [盒盒问卷设计](https://github.com/hexiaofeier/hehe-survey-question-design) | 设计阶段关联研究问题、变量、题目与交叉分析用途；回收后按最终问卷与实际字段分析 |
+| [hehe-report-writing](https://github.com/hexiaofeier/hehe-report-writing) | 已安装时默认润色完整研究文本，保留分析内容、条件和附件位置 |
+| [hehe-report-presentation](https://github.com/hexiaofeier/hehe-report-presentation) | 已安装时主动介绍下拉HTML、16:9、9:16、A4翻页HTML、相应PDF及可编辑PPT，按用户选择制作；默认下拉HTML |
+
+**独立安装即可开展研究。** 未安装上述写作或呈现Skill时，使用本Skill的文字检查、模板和脚本完成基础HTML报告。
 
 <a id="quick-start"></a>
 
-## 🚀 安装与开始使用
+## 🚀 安装后，把研究需求交给Agent
 
-**安装名称已更新为`hehe-user-quantitative-research`，GitHub仓库地址保持不变。** 仓库只安装这一个独立Skill。
+1. 下载[独立安装包](https://github.com/hexiaofeier/hehe-survey-analysis-workbook/releases/download/v2026.12.07-v1/hehe-user-quantitative-research-v2026.12.07-v1.zip)。
+2. 解压，将`hehe-user-quantitative-research/`整个文件夹放入客户端的Skills目录。
+3. 保留子目录，新开会话，使用新名称调用。
 
-1. 下载[新版独立安装包](https://github.com/hexiaofeier/hehe-survey-analysis-workbook/releases/download/v2026.12.07-v1/hehe-user-quantitative-research-v2026.12.07-v1.zip)。
-2. 解压，将其中`hehe-user-quantitative-research/`整个目录放入客户端配置的Skills目录。
-3. 保留子目录，新开会话后调用。
+Codex常用`~/.codex/skills/`，Claude Code常用`~/.claude/skills/`，以客户端实际配置为准。也可以克隆本仓库，复制其中的`skills/hehe-user-quantitative-research/`目录。
 
-也可以克隆仓库，复制其中`skills/hehe-user-quantitative-research/`目录：
+**旧版迁移：** 已安装`hehe-survey-analysis-workbook`的用户，先备份个人修改，再用新目录替换旧入口，只保留一份活动版本。GitHub仓库地址及历史记录保留，安装与调用改用新名称。
 
-```bash
-git clone https://github.com/hexiaofeier/hehe-survey-analysis-workbook.git
-```
-
-```text
-你的Skills目录/
-└── hehe-user-quantitative-research/
-    ├── SKILL.md
-    ├── agents/openai.yaml
-    ├── references/       # 样本检查、统计、图表与报告方法
-    ├── scripts/          # 基础计算、图表布局、刷新与交付核对
-    └── assets/brief.html
-```
-
-Codex常用`~/.codex/skills/`，Claude Code常用`~/.claude/skills/`，以客户端实际配置为准。
-
-**从旧版升级：** 已安装`hehe-survey-analysis-workbook`的用户，先备份其中的个人修改，再用新目录`hehe-user-quantitative-research`替换旧入口；只保留一份活动版本，新开会话并改用新名称调用。再次更新新版时，替换完整同名目录即可。
-
-### 从回收数据做完整研究
+### 一次完整研究
 
 ```text
 使用 $hehe-user-quantitative-research 分析这份SAV与最终问卷。
-先检查样本，保留全部记录并标明异常依据，让我确定纳入范围。
-随后分析整体情况，并根据研究目的确定重要人群维度，
-贯穿适用的画像、行为、需求与评价题，继续追查重要差异。
-交付全量标记表、综合分析与可编辑图表Excel、MD与侧栏HTML报告，
+先检查样本，保留全部记录，标明异常依据，让我确认纳入范围。
+随后分析整体情况，根据研究目的确定重要人群维度，
+贯穿适用的画像、行为、需求与评价题，并继续追查重要差异。
+交付全量标记表、综合Excel与原生图表、MD和侧栏HTML报告，
 以及实际使用的脚本和运行说明。
 ```
 
-### 样本已经确认，直接分析
+### 已有成果，直接接续
 
 ```text
 使用 $hehe-user-quantitative-research 分析这份问卷。
-沿用附件中全部纳入、不加权的决定。
+沿用已经确认的全部纳入、不加权口径。
 重点比较养宠条件和使用频率对应的行为、问题与满意度差异。
-统计与原生可编辑图表合成一份Excel，另交完整研究报告与下拉HTML。
+统计与可编辑图表合成一份Excel，另交完整研究报告与下拉HTML。
 ```
-
-### 已有统计结果，只制作图表库
 
 ```text
-使用 $hehe-user-quantitative-research，根据这份已确认的统计表制作图表库。
-沿用现有分组、逐题分母和结果，不重新清洗或计算。
-先检查代表图，再完成总体和重要维度的图表；保留库内统一数据源，
-交付可独立浏览、可编辑并能复制到PPT的Excel。
+使用 $hehe-user-quantitative-research，根据这份确认统计表制作图表库。
+沿用现有分组、逐题分母和结果，先检查代表图，再完成本次制图范围。
 ```
-
-### 只核对局部结果
 
 ```text
-使用 $hehe-user-quantitative-research 核对Q12与Q18。
-比较同一人体验前后的选择，保留有效配对人数、变化和差值。
-这次只交这两个题的结果与口径说明。
+使用 $hehe-user-quantitative-research，根据这些确认结果撰写研究报告。
+说明总体发现、重要人群差异、解释与建议，附统计和图表位置。
 ```
 
-### 制作端依赖，按要执行的环节准备
+只检查样本、只跑统计或只核对几道题，也可直接说明范围。
+
+<details>
+<summary><strong>展开查看：制作环境与依赖</strong></summary>
 
 | 任务 | 所需能力或依赖 |
 |---|---|
-| 随包基础统计脚本 | Python 3.10+；CSV使用标准库，SAV另需`pyreadstat`和`pandas` |
-| Excel与原生图表制作 | Agent可用的电子表格制作工具；实际工具与版本写入项目运行说明 |
+| 随包基础统计脚本 | Python 3.10+；CSV使用标准库，SAV另需`pyreadstat`、`pandas` |
+| Excel与原生图表制作 | Agent可用的电子表格制作工具，具体工具和版本随项目记录 |
 | 随包基础HTML | Python 3.10+、`markdown`、`beautifulsoup4` |
-| 图表引用刷新 | Python 3.10+、`lxml`；按随附说明先完成需要的重算，再刷新图表引用与缓存 |
-| 检验或其他模型 | 按选用方法准备`scipy`、`statsmodels`或相应R环境等 |
+| 图表引用刷新 | Python 3.10+、`lxml`；先完成需要的重算，再刷新图表引用和缓存 |
+| 检验或其他模型 | 按实际方法准备`scipy`、`statsmodels`或相应R环境等 |
 
-收到成果的人可用Excel等兼容软件、浏览器直接阅读。PPT复制及改值后的图表表现，应在实际使用的软件中检查；制作端环境及验证范围随成果说明。无需为使用本Skill安装全部统计库、其他Skill或付费API。复建仓库示例的具体依赖见示例说明，与读取Skill方法或使用其他电子表格工具分开准备。
+依赖按本次环节准备。收到成果的人可用Excel等兼容软件、浏览器阅读；PPT复制和编辑后的图表显示，需在实际软件中检查。复建公开示例所用的开发工具另列于[示例说明](examples/integrated-workbook/README.md)，与日常阅读、编辑成果分开。
+
+</details>
 
 <a id="examples"></a>
 
-## 📊 公开示例：下载后直接看交付效果
+## 📂 公开示例，输入和成果一起下载
 
-新版示例使用仓库中已有的**120条合成扫地机器人答卷**，展示总体、养宠条件、使用频率及相应图表。全部为教学模拟数据。
-
-| 文件 | 查看内容 |
+| 文件 | 内容 |
 |---|---|
-| [新版示例说明](examples/integrated-workbook/README.md) | 研究题目、字段、分组、统计口径及核对方式 |
-| [综合分析与可编辑图表Excel](examples/integrated-workbook/integrated-analysis.xlsx) | 新版导航、总数据表、总体与分维图表 |
-| [Markdown研究报告](examples/integrated-workbook/analysis-report.md) | 从总体发现到人群差异的分析解读 |
-| [侧栏HTML研究报告](examples/integrated-workbook/analysis-report.html) | 下载后用浏览器打开；与Markdown内容一致 |
-| [图表制作清单](examples/integrated-workbook/chart-manifest.json) | 图型、数据引用及刷新核对信息 |
-| [合成答卷CSV](examples/robot-vacuum/responses.csv) | 公开、可复算的模拟输入 |
-| [历史示例](examples/robot-vacuum/README.md) | 2026.11.10版的分模块统计与质量标记，保留供对照；不代表新版综合Excel结构 |
+| [综合Excel与30张原生图表](examples/integrated-workbook/integrated-analysis.xlsx) | 9张工作表，7张可见；导航、方案、结论、总表、总体及分维图表 |
+| [HTML研究报告](examples/integrated-workbook/analysis-report.html) · [Markdown正文](examples/integrated-workbook/analysis-report.md) | 同内容的研究发现、人群差异、分析与建议 |
+| [全量标记样本表](examples/robot-vacuum/sample-review.xlsx) | 同一合成样本的质量检查与纳入记录 |
+| [原始合成CSV](examples/robot-vacuum/responses.csv) | 120条教学记录，可独立复算 |
+| [图表制作清单](examples/integrated-workbook/chart-manifest.json) | 图型、数据引用与刷新信息 |
+| [示例说明](examples/integrated-workbook/README.md) | 字段、分组、统计口径、依赖及复算方法 |
+| [历史示例](examples/robot-vacuum/README.md) | 保留2026.11.10版供对照 |
 
-发布检查：
+公开示例完成**306项当前结果核对、306项历史独立复算、30张原生图检查及Excel实开验证**。在仓库根目录运行以下命令，可核对发布文件、模拟结果、图表和本地链接：
 
 ```bash
 python scripts/validate_release.py
 ```
 
-示例的实际运行与复算方式见[新版示例说明](examples/integrated-workbook/README.md)。真实项目使用自己的问卷和已确认样本口径，保存本次计算与制作脚本。
+## 🗓️ 更新记录
 
-## 更新记录
-
-### 2026.12.07 · v2026.12.07-v1
-
-- 更名为`hehe-user-quantitative-research`，仓库地址保留；形成可独立使用的样本检查、统计、图表、研究文本四环节。
-- 默认一份综合Excel，统计与图表引用同一份确认结果；总数据表紧接结论，按原问卷模块集中呈现。
-- 完善选图、单选合图、多选分组独立图、逻辑排序、固定组色及专项图表规则。
-- 常规选项每项一行占比，保留题底样本量；统一蓝色模块、红色题头和浅灰汇总，后台计数与辅助引用普通隐藏。
-- 加入图表布局、引用刷新、原生图表及交付链接核对工具，并更新合成公开示例。
-- 完整文本默认Markdown与侧栏HTML；写作、呈现Skill均为可选配合，保持独立交付能力。
-
-### 2026.11.10 · v2026.11.10-v1
-
-补齐样本质量标记、用户决定纳入、主要维度贯穿分析、差异追查，以及Markdown与侧栏HTML交付。
-
-### 2026.10.05 · 首版
-
-以`hehe-survey-analysis-workbook`独立发布，提供问卷统计方法、合成示例与复算工具。
+| 版本 | 主要更新 |
+|---|---|
+| **2026.12.07 · v2026.12.07-v1** | 更名为用户定量研究，贯通四环节；综合Excel、独立选图与分维规则、原生图表工具、完整研究报告和新版模拟示例公开 |
+| **2026.11.10 · v2026.11.10-v1** | 样本全量标记与用户纳入决定、主要维度贯穿分析、差异追查、Markdown与侧栏HTML |
+| **2026.10.05 · 首版** | 以`hehe-survey-analysis-workbook`独立发布，提供问卷统计方法、合成示例及复算工具 |
 
 完整记录见[CHANGELOG](CHANGELOG.md)。
 
-## 盒盒研究工具
+---
 
-[盒盒问卷设计Skill](https://github.com/hexiaofeier/hehe-survey-question-design) · [盒盒行业研究技能包](https://github.com/hexiaofeier/hehe-industry-research-skill-pack) · [专业报告写作](https://github.com/hexiaofeier/hehe-report-writing) · [商业报告呈现](https://github.com/hexiaofeier/hehe-report-presentation)
+<div align="center">
 
-**作者：盒子 · hehe** ｜ [GitHub](https://github.com/hexiaofeier) ｜ [反馈问题](https://github.com/hexiaofeier/hehe-survey-analysis-workbook/issues)
+### 盒盒研究工具
 
-欢迎带着研究目的、匿名化字段与最小复现例反馈问题。项目采用[MIT License](LICENSE)。
+[问卷设计](https://github.com/hexiaofeier/hehe-survey-question-design) · [行业研究技能包](https://github.com/hexiaofeier/hehe-industry-research-skill-pack) · [专业报告写作](https://github.com/hexiaofeier/hehe-report-writing) · [商业报告呈现](https://github.com/hexiaofeier/hehe-report-presentation)
+
+**作者：盒子 · hehe**<br>
+[GitHub](https://github.com/hexiaofeier) · [反馈问题](https://github.com/hexiaofeier/hehe-survey-analysis-workbook/issues) · [MIT License](LICENSE)
+
+欢迎分享使用反馈、提出改进建议，也欢迎为项目点一颗⭐。
+
+</div>
